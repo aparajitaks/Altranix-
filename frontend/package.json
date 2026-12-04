@@ -1,0 +1,46 @@
+{
+  "name": "altranix-b2b-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production B2B medical devices website for ALTRANIX",
+  "scripts": {
+    "dev": "next dev",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "prebuild": "npm run validate:data",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" \"data/**/*.json\"",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"data/**/*.json\"",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.9.1",
+    "lucide-react": "^0.468.0",
+    "next": "14.2.30",
+    "nodemailer": "^6.9.16",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.54.2",
+    "sharp": "^0.35.6",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^22.10.2",
+    "@types/nodemailer": "^6.4.17",
+    "@types/react": "^18.3.17",
+    "@types/react-dom": "^18.3.5",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "14.2.30",
+    "eslint-config-prettier": "^9.1.0",
+    "lighthouse": "^13.7.0",
+    "postcss": "^8.4.49",
+    "prettier": "^3.4.2",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,52 @@
+import React from "react";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+import type { Category } from "@/lib/schemas";
+import { ProductImage } from "./ProductImage";
+
+interface CategoryTileProps {
+  category: Category;
+  productCount: number;
+}
+
+export function CategoryTile({ category, productCount }: CategoryTileProps) {
+  return (
+    <Link
+      href={`/products/category/${category.slug}`}
+      className="group flex flex-col overflow-hidden rounded-card border border-surface-border bg-white shadow-card transition-all hover:-translate-y-0.5 hover:border-brand-500 hover:shadow-card-hover"
+    >
+      <div className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-surface-bg/60 p-4">
+        <ProductImage
+          src={category.image}
+          alt={category.imageAlt}
+          width={400}
+          height={300}
+          className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+        />
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <div className="mb-2 flex items-center justify-between gap-2">
+          <span className="rounded-full bg-surface-bg px-2.5 py-0.5 text-xs font-semibold text-brand-600">
+            {category.productLines.join(" • ")}
+          </span>
+          <span className="text-xs font-medium text-ink-muted">
+            {productCount} {productCount === 1 ? "Product" : "Products"}
+          </span>
+        </div>
+        <h3 className="font-heading text-lg font-bold text-navy-900 group-hover:text-brand-600">
+          {category.name}
+        </h3>
+        <p className="mt-1.5 line-clamp-2 flex-1 text-sm leading-relaxed text-ink-muted">
+          {category.shortDescription}
+        </p>
+        <div className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600">
+          <span>View Category</span>
+          <ArrowRight
+            className="h-4 w-4 transition-transform group-hover:translate-x-1"
+            aria-hidden="true"
+          />
+        </div>
+      </div>
+    </Link>
+  );
+}

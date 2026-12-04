@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="placeholderTitle">
+  <title id="placeholderTitle">ALTRANIX Product Image Placeholder</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F9FF" />
+      <stop offset="100%" stop-color="#EAF2FF" />
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1F5C" />
+      <stop offset="50%" stop-color="#0A3FA8" />
+      <stop offset="100%" stop-color="#00A8F0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="24" fill="url(#bgGrad)" />
+  <rect x="24" y="24" width="552" height="552" rx="18" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="2" />
+  <circle cx="300" cy="245" r="96" fill="#F5F9FF" stroke="#DCE6F5" stroke-width="2" />
+  <path d="M222 212 C256 158, 344 158, 378 212" fill="none" stroke="url(#arcGrad)" stroke-width="10" stroke-linecap="round" />
+  <path d="M222 278 C256 332, 344 332, 378 278" fill="none" stroke="#00A8F0" stroke-width="10" stroke-linecap="round" />
+  <rect x="282" y="205" width="36" height="80" rx="8" fill="#0A3FA8" opacity="0.12" />
+  <path d="M300 220 V270 M275 245 H325" stroke="#0A3FA8" stroke-width="8" stroke-linecap="round" />
+  <text x="300" y="395" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#0A1F5C" letter-spacing="3">ALTRANIX&#174;</text>
+  <text x="300" y="430" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#2E6DB4">Product Photo Pending</text>
+  <text x="300" y="458" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#5B6B8A">Full specifications and sizes available below</text>
+</svg>

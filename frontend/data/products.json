@@ -1,0 +1,4105 @@
+[
+  {
+    "id": "p1",
+    "slug": "altracath-short-term-hemodialysis-catheter",
+    "name": "Altracath™ Short-Term Hemodialysis Catheter",
+    "displayTitle": "Altracath™ Short-Term Hemodialysis Catheter",
+    "productLine": "Altracath",
+    "categorySlug": "hemodialysis-catheters",
+    "featured": true,
+    "shortDescription": "Biocompatible polyurethane multi-lumen catheter with infinity transition soft tip and complete insertion kit.",
+    "overview": "Altracath™ Short-Term Hemodialysis Catheter is engineered in biocompatible polyurethane with an infinity transition soft atraumatic tip, rotating suture wing, and radiopaque shaft across single, double, and triple lumen configurations.",
+    "features": [
+      "Soft atraumatic tip",
+      "High flow rate",
+      "Kink resistant",
+      "Radiopaque",
+      "Long-term / short-term access",
+      "Infinity transition soft tip",
+      "Biocompatible polyurethane",
+      "Rotating suture wing",
+      "Multi-lumen (single, double, triple) in curved and straight designs",
+      "Variety of extension tube configurations"
+    ],
+    "indications": [
+      "Hemodialysis access (short/long-term)",
+      "Acute kidney injury (AKI)",
+      "Chronic kidney disease (CKD)",
+      "Plasmapheresis / apheresis (as per clinical requirement)"
+    ],
+    "clinicalClaims": [],
+    "kitContents": [
+      "Catheter",
+      "Guidewire",
+      "Introducer needle",
+      "Scalpel",
+      "Syringe",
+      "Dilator",
+      "Suture",
+      "Dressing",
+      "Drape"
+    ],
+    "packContents": [],
+    "storageInfo": "",
+    "sterilization": "Sterile insertion kit",
+    "packaging": "Complete insertion kit",
+    "codeFormat": "AHDC + French size + x + length(cm) + tip (S = Straight, C = Curved, PC = Pre-curved; e.g., AHDC11.5x13C)",
+    "masterConfirmNote": "Note: Confirm product codes and size configurations against the approved product master.",
+    "tags": [
+      "AHDC",
+      "Altracath",
+      "hemodialysis",
+      "short-term catheter",
+      "multi-lumen",
+      "AKI",
+      "CKD",
+      "apheresis",
+      "polyurethane"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altracath-short-term-catheter-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-lg.webp",
+        "alt": "Altracath 12 Fr 13.5 cm triple-lumen hemodialysis catheter with rotating suture wing and colour-coded clamps",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-insertion-kit-sm.webp",
+        "lg": "/images/products/altracath-insertion-kit-lg.webp",
+        "alt": "Complete hemodialysis catheter insertion kit with drape, scalpel, syringe, introducer needles, dilator, catheter, and guidewire",
+        "width": 1200,
+        "height": 894,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Product Line",
+        "value": "Altracath™"
+      },
+      {
+        "label": "Material",
+        "value": "Biocompatible polyurethane"
+      },
+      {
+        "label": "Tip Design",
+        "value": "Infinity transition soft atraumatic tip"
+      },
+      {
+        "label": "Lumen Configurations",
+        "value": "Single, Double, Triple lumen"
+      },
+      {
+        "label": "Tip Styles",
+        "value": "Straight (S), Curved (C), Pre-curved (PC)"
+      },
+      {
+        "label": "French Sizes",
+        "value": "7.0 Fr, 8.0 Fr, 8.5 Fr, 10 Fr, 11 Fr, 11.5 Fr, 12 Fr"
+      },
+      {
+        "label": "Lengths",
+        "value": "9 cm to 20 cm"
+      },
+      {
+        "label": "Product Code Format",
+        "value": "AHDC + Fr + x + length(cm) + tip (e.g., AHDC11.5x13C)"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "code",
+        "label": "Product Code",
+        "type": "text"
+      },
+      {
+        "key": "lumen",
+        "label": "Lumen",
+        "type": "text"
+      },
+      {
+        "key": "frenchSize",
+        "label": "French Size",
+        "type": "text"
+      },
+      {
+        "key": "lengthCm",
+        "label": "Length",
+        "type": "text"
+      },
+      {
+        "key": "tip",
+        "label": "Tip",
+        "type": "text"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "single-AHDC7.0x13S",
+        "code": "AHDC7.0x13S",
+        "enquiryLabel": "AHDC7.0x13S (Single Lumen, 7.0 Fr, 13 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC7.0x13S",
+          "lumen": "Single",
+          "frenchSize": "7.0 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC7.0x15S",
+        "code": "AHDC7.0x15S",
+        "enquiryLabel": "AHDC7.0x15S (Single Lumen, 7.0 Fr, 15 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC7.0x15S",
+          "lumen": "Single",
+          "frenchSize": "7.0 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC7.0x16S",
+        "code": "AHDC7.0x16S",
+        "enquiryLabel": "AHDC7.0x16S (Single Lumen, 7.0 Fr, 16 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC7.0x16S",
+          "lumen": "Single",
+          "frenchSize": "7.0 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC7.0x20S",
+        "code": "AHDC7.0x20S",
+        "enquiryLabel": "AHDC7.0x20S (Single Lumen, 7.0 Fr, 20 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC7.0x20S",
+          "lumen": "Single",
+          "frenchSize": "7.0 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC8.5x13S",
+        "code": "AHDC8.5x13S",
+        "enquiryLabel": "AHDC8.5x13S (Single Lumen, 8.5 Fr, 13 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13S",
+          "lumen": "Single",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC8.5x15S",
+        "code": "AHDC8.5x15S",
+        "enquiryLabel": "AHDC8.5x15S (Single Lumen, 8.5 Fr, 15 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x15S",
+          "lumen": "Single",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC8.5x16S",
+        "code": "AHDC8.5x16S",
+        "enquiryLabel": "AHDC8.5x16S (Single Lumen, 8.5 Fr, 16 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x16S",
+          "lumen": "Single",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "single-AHDC8.5x20S",
+        "code": "AHDC8.5x20S",
+        "enquiryLabel": "AHDC8.5x20S (Single Lumen, 8.5 Fr, 20 cm, Straight)",
+        "lumen": "Single",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x20S",
+          "lumen": "Single",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.0x9S",
+        "code": "AHDC8.0x9S",
+        "enquiryLabel": "AHDC8.0x9S (Double Lumen, 8.0 Fr, 9 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.0x9S",
+          "lumen": "Double",
+          "frenchSize": "8.0 Fr",
+          "lengthCm": "9 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.0x9C",
+        "code": "AHDC8.0x9C",
+        "enquiryLabel": "AHDC8.0x9C (Double Lumen, 8.0 Fr, 9 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.0x9C",
+          "lumen": "Double",
+          "frenchSize": "8.0 Fr",
+          "lengthCm": "9 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.0x9PC",
+        "code": "AHDC8.0x9PC",
+        "enquiryLabel": "AHDC8.0x9PC (Double Lumen, 8.0 Fr, 9 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.0x9PC",
+          "lumen": "Double",
+          "frenchSize": "8.0 Fr",
+          "lengthCm": "9 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.5x11S",
+        "code": "AHDC8.5x11S",
+        "enquiryLabel": "AHDC8.5x11S (Double Lumen, 8.5 Fr, 11 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x11S",
+          "lumen": "Double",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "11 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.5x11C",
+        "code": "AHDC8.5x11C",
+        "enquiryLabel": "AHDC8.5x11C (Double Lumen, 8.5 Fr, 11 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x11C",
+          "lumen": "Double",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "11 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.5x11PC",
+        "code": "AHDC8.5x11PC",
+        "enquiryLabel": "AHDC8.5x11PC (Double Lumen, 8.5 Fr, 11 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x11PC",
+          "lumen": "Double",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "11 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.5x13S",
+        "code": "AHDC8.5x13S",
+        "enquiryLabel": "AHDC8.5x13S (Double Lumen, 8.5 Fr, 13 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13S",
+          "lumen": "Double",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.5x13C",
+        "code": "AHDC8.5x13C",
+        "enquiryLabel": "AHDC8.5x13C (Double Lumen, 8.5 Fr, 13 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13C",
+          "lumen": "Double",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC8.5x13PC",
+        "code": "AHDC8.5x13PC",
+        "enquiryLabel": "AHDC8.5x13PC (Double Lumen, 8.5 Fr, 13 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13PC",
+          "lumen": "Double",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x13S",
+        "code": "AHDC10x13S",
+        "enquiryLabel": "AHDC10x13S (Double Lumen, 10 Fr, 13 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x13S",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x13C",
+        "code": "AHDC10x13C",
+        "enquiryLabel": "AHDC10x13C (Double Lumen, 10 Fr, 13 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x13C",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x13PC",
+        "code": "AHDC10x13PC",
+        "enquiryLabel": "AHDC10x13PC (Double Lumen, 10 Fr, 13 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x13PC",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x15S",
+        "code": "AHDC10x15S",
+        "enquiryLabel": "AHDC10x15S (Double Lumen, 10 Fr, 15 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x15S",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x15C",
+        "code": "AHDC10x15C",
+        "enquiryLabel": "AHDC10x15C (Double Lumen, 10 Fr, 15 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x15C",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x15PC",
+        "code": "AHDC10x15PC",
+        "enquiryLabel": "AHDC10x15PC (Double Lumen, 10 Fr, 15 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x15PC",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x16S",
+        "code": "AHDC10x16S",
+        "enquiryLabel": "AHDC10x16S (Double Lumen, 10 Fr, 16 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x16S",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x16C",
+        "code": "AHDC10x16C",
+        "enquiryLabel": "AHDC10x16C (Double Lumen, 10 Fr, 16 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x16C",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x16PC",
+        "code": "AHDC10x16PC",
+        "enquiryLabel": "AHDC10x16PC (Double Lumen, 10 Fr, 16 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x16PC",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x19S",
+        "code": "AHDC10x19S",
+        "enquiryLabel": "AHDC10x19S (Double Lumen, 10 Fr, 19 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x19S",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x19C",
+        "code": "AHDC10x19C",
+        "enquiryLabel": "AHDC10x19C (Double Lumen, 10 Fr, 19 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x19C",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x19PC",
+        "code": "AHDC10x19PC",
+        "enquiryLabel": "AHDC10x19PC (Double Lumen, 10 Fr, 19 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x19PC",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x20S",
+        "code": "AHDC10x20S",
+        "enquiryLabel": "AHDC10x20S (Double Lumen, 10 Fr, 20 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x20S",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x20C",
+        "code": "AHDC10x20C",
+        "enquiryLabel": "AHDC10x20C (Double Lumen, 10 Fr, 20 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x20C",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC10x20PC",
+        "code": "AHDC10x20PC",
+        "enquiryLabel": "AHDC10x20PC (Double Lumen, 10 Fr, 20 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC10x20PC",
+          "lumen": "Double",
+          "frenchSize": "10 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x13S",
+        "code": "AHDC11x13S",
+        "enquiryLabel": "AHDC11x13S (Double Lumen, 11 Fr, 13 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x13S",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x13C",
+        "code": "AHDC11x13C",
+        "enquiryLabel": "AHDC11x13C (Double Lumen, 11 Fr, 13 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x13C",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x13PC",
+        "code": "AHDC11x13PC",
+        "enquiryLabel": "AHDC11x13PC (Double Lumen, 11 Fr, 13 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x13PC",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x15S",
+        "code": "AHDC11x15S",
+        "enquiryLabel": "AHDC11x15S (Double Lumen, 11 Fr, 15 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x15S",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x15C",
+        "code": "AHDC11x15C",
+        "enquiryLabel": "AHDC11x15C (Double Lumen, 11 Fr, 15 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x15C",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x15PC",
+        "code": "AHDC11x15PC",
+        "enquiryLabel": "AHDC11x15PC (Double Lumen, 11 Fr, 15 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x15PC",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x16S",
+        "code": "AHDC11x16S",
+        "enquiryLabel": "AHDC11x16S (Double Lumen, 11 Fr, 16 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x16S",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x16C",
+        "code": "AHDC11x16C",
+        "enquiryLabel": "AHDC11x16C (Double Lumen, 11 Fr, 16 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x16C",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x16PC",
+        "code": "AHDC11x16PC",
+        "enquiryLabel": "AHDC11x16PC (Double Lumen, 11 Fr, 16 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x16PC",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x19S",
+        "code": "AHDC11x19S",
+        "enquiryLabel": "AHDC11x19S (Double Lumen, 11 Fr, 19 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x19S",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x19C",
+        "code": "AHDC11x19C",
+        "enquiryLabel": "AHDC11x19C (Double Lumen, 11 Fr, 19 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x19C",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x19PC",
+        "code": "AHDC11x19PC",
+        "enquiryLabel": "AHDC11x19PC (Double Lumen, 11 Fr, 19 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x19PC",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x20S",
+        "code": "AHDC11x20S",
+        "enquiryLabel": "AHDC11x20S (Double Lumen, 11 Fr, 20 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x20S",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x20C",
+        "code": "AHDC11x20C",
+        "enquiryLabel": "AHDC11x20C (Double Lumen, 11 Fr, 20 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x20C",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11x20PC",
+        "code": "AHDC11x20PC",
+        "enquiryLabel": "AHDC11x20PC (Double Lumen, 11 Fr, 20 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11x20PC",
+          "lumen": "Double",
+          "frenchSize": "11 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x11.5S",
+        "code": "AHDC11.5x11.5S",
+        "enquiryLabel": "AHDC11.5x11.5S (Double Lumen, 11.5 Fr, 11.5 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x11.5S",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "11.5 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x11.5C",
+        "code": "AHDC11.5x11.5C",
+        "enquiryLabel": "AHDC11.5x11.5C (Double Lumen, 11.5 Fr, 11.5 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x11.5C",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "11.5 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x11.5PC",
+        "code": "AHDC11.5x11.5PC",
+        "enquiryLabel": "AHDC11.5x11.5PC (Double Lumen, 11.5 Fr, 11.5 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x11.5PC",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "11.5 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x13S",
+        "code": "AHDC11.5x13S",
+        "enquiryLabel": "AHDC11.5x13S (Double Lumen, 11.5 Fr, 13 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13S",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x13C",
+        "code": "AHDC11.5x13C",
+        "enquiryLabel": "AHDC11.5x13C (Double Lumen, 11.5 Fr, 13 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13C",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x13PC",
+        "code": "AHDC11.5x13PC",
+        "enquiryLabel": "AHDC11.5x13PC (Double Lumen, 11.5 Fr, 13 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13PC",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x15S",
+        "code": "AHDC11.5x15S",
+        "enquiryLabel": "AHDC11.5x15S (Double Lumen, 11.5 Fr, 15 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x15S",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x15C",
+        "code": "AHDC11.5x15C",
+        "enquiryLabel": "AHDC11.5x15C (Double Lumen, 11.5 Fr, 15 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x15C",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x15PC",
+        "code": "AHDC11.5x15PC",
+        "enquiryLabel": "AHDC11.5x15PC (Double Lumen, 11.5 Fr, 15 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x15PC",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x16S",
+        "code": "AHDC11.5x16S",
+        "enquiryLabel": "AHDC11.5x16S (Double Lumen, 11.5 Fr, 16 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x16S",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x16C",
+        "code": "AHDC11.5x16C",
+        "enquiryLabel": "AHDC11.5x16C (Double Lumen, 11.5 Fr, 16 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x16C",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x16PC",
+        "code": "AHDC11.5x16PC",
+        "enquiryLabel": "AHDC11.5x16PC (Double Lumen, 11.5 Fr, 16 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x16PC",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x19S",
+        "code": "AHDC11.5x19S",
+        "enquiryLabel": "AHDC11.5x19S (Double Lumen, 11.5 Fr, 19 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x19S",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x19C",
+        "code": "AHDC11.5x19C",
+        "enquiryLabel": "AHDC11.5x19C (Double Lumen, 11.5 Fr, 19 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x19C",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x19PC",
+        "code": "AHDC11.5x19PC",
+        "enquiryLabel": "AHDC11.5x19PC (Double Lumen, 11.5 Fr, 19 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x19PC",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x20S",
+        "code": "AHDC11.5x20S",
+        "enquiryLabel": "AHDC11.5x20S (Double Lumen, 11.5 Fr, 20 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x20S",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x20C",
+        "code": "AHDC11.5x20C",
+        "enquiryLabel": "AHDC11.5x20C (Double Lumen, 11.5 Fr, 20 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x20C",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC11.5x20PC",
+        "code": "AHDC11.5x20PC",
+        "enquiryLabel": "AHDC11.5x20PC (Double Lumen, 11.5 Fr, 20 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x20PC",
+          "lumen": "Double",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x13S",
+        "code": "AHDC12x13S",
+        "enquiryLabel": "AHDC12x13S (Double Lumen, 12 Fr, 13 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13S",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x13C",
+        "code": "AHDC12x13C",
+        "enquiryLabel": "AHDC12x13C (Double Lumen, 12 Fr, 13 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13C",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x13PC",
+        "code": "AHDC12x13PC",
+        "enquiryLabel": "AHDC12x13PC (Double Lumen, 12 Fr, 13 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13PC",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x13.5S",
+        "code": "AHDC12x13.5S",
+        "enquiryLabel": "AHDC12x13.5S (Double Lumen, 12 Fr, 13.5 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13.5S",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x13.5C",
+        "code": "AHDC12x13.5C",
+        "enquiryLabel": "AHDC12x13.5C (Double Lumen, 12 Fr, 13.5 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13.5C",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x13.5PC",
+        "code": "AHDC12x13.5PC",
+        "enquiryLabel": "AHDC12x13.5PC (Double Lumen, 12 Fr, 13.5 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13.5PC",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x15S",
+        "code": "AHDC12x15S",
+        "enquiryLabel": "AHDC12x15S (Double Lumen, 12 Fr, 15 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x15S",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x15C",
+        "code": "AHDC12x15C",
+        "enquiryLabel": "AHDC12x15C (Double Lumen, 12 Fr, 15 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x15C",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x15PC",
+        "code": "AHDC12x15PC",
+        "enquiryLabel": "AHDC12x15PC (Double Lumen, 12 Fr, 15 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x15PC",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x16S",
+        "code": "AHDC12x16S",
+        "enquiryLabel": "AHDC12x16S (Double Lumen, 12 Fr, 16 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x16S",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x16C",
+        "code": "AHDC12x16C",
+        "enquiryLabel": "AHDC12x16C (Double Lumen, 12 Fr, 16 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x16C",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x16PC",
+        "code": "AHDC12x16PC",
+        "enquiryLabel": "AHDC12x16PC (Double Lumen, 12 Fr, 16 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x16PC",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x19S",
+        "code": "AHDC12x19S",
+        "enquiryLabel": "AHDC12x19S (Double Lumen, 12 Fr, 19 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x19S",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x19C",
+        "code": "AHDC12x19C",
+        "enquiryLabel": "AHDC12x19C (Double Lumen, 12 Fr, 19 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x19C",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x19PC",
+        "code": "AHDC12x19PC",
+        "enquiryLabel": "AHDC12x19PC (Double Lumen, 12 Fr, 19 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x19PC",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x20S",
+        "code": "AHDC12x20S",
+        "enquiryLabel": "AHDC12x20S (Double Lumen, 12 Fr, 20 cm, Straight)",
+        "lumen": "Double",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x20S",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x20C",
+        "code": "AHDC12x20C",
+        "enquiryLabel": "AHDC12x20C (Double Lumen, 12 Fr, 20 cm, Curved)",
+        "lumen": "Double",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x20C",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "double-AHDC12x20PC",
+        "code": "AHDC12x20PC",
+        "enquiryLabel": "AHDC12x20PC (Double Lumen, 12 Fr, 20 cm, Pre-curved)",
+        "lumen": "Double",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x20PC",
+          "lumen": "Double",
+          "frenchSize": "12 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x13S",
+        "code": "AHDC8.5x13S",
+        "enquiryLabel": "AHDC8.5x13S (Triple Lumen, 8.5 Fr, 13 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13S",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x13C",
+        "code": "AHDC8.5x13C",
+        "enquiryLabel": "AHDC8.5x13C (Triple Lumen, 8.5 Fr, 13 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13C",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x13PC",
+        "code": "AHDC8.5x13PC",
+        "enquiryLabel": "AHDC8.5x13PC (Triple Lumen, 8.5 Fr, 13 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13PC",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x13.5S",
+        "code": "AHDC8.5x13.5S",
+        "enquiryLabel": "AHDC8.5x13.5S (Triple Lumen, 8.5 Fr, 13.5 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13.5S",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x13.5C",
+        "code": "AHDC8.5x13.5C",
+        "enquiryLabel": "AHDC8.5x13.5C (Triple Lumen, 8.5 Fr, 13.5 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13.5C",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x13.5PC",
+        "code": "AHDC8.5x13.5PC",
+        "enquiryLabel": "AHDC8.5x13.5PC (Triple Lumen, 8.5 Fr, 13.5 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x13.5PC",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x15S",
+        "code": "AHDC8.5x15S",
+        "enquiryLabel": "AHDC8.5x15S (Triple Lumen, 8.5 Fr, 15 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x15S",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x15C",
+        "code": "AHDC8.5x15C",
+        "enquiryLabel": "AHDC8.5x15C (Triple Lumen, 8.5 Fr, 15 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x15C",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x15PC",
+        "code": "AHDC8.5x15PC",
+        "enquiryLabel": "AHDC8.5x15PC (Triple Lumen, 8.5 Fr, 15 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x15PC",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x16S",
+        "code": "AHDC8.5x16S",
+        "enquiryLabel": "AHDC8.5x16S (Triple Lumen, 8.5 Fr, 16 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x16S",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x16C",
+        "code": "AHDC8.5x16C",
+        "enquiryLabel": "AHDC8.5x16C (Triple Lumen, 8.5 Fr, 16 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x16C",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x16PC",
+        "code": "AHDC8.5x16PC",
+        "enquiryLabel": "AHDC8.5x16PC (Triple Lumen, 8.5 Fr, 16 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x16PC",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x19S",
+        "code": "AHDC8.5x19S",
+        "enquiryLabel": "AHDC8.5x19S (Triple Lumen, 8.5 Fr, 19 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x19S",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x19C",
+        "code": "AHDC8.5x19C",
+        "enquiryLabel": "AHDC8.5x19C (Triple Lumen, 8.5 Fr, 19 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x19C",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x19PC",
+        "code": "AHDC8.5x19PC",
+        "enquiryLabel": "AHDC8.5x19PC (Triple Lumen, 8.5 Fr, 19 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x19PC",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x20S",
+        "code": "AHDC8.5x20S",
+        "enquiryLabel": "AHDC8.5x20S (Triple Lumen, 8.5 Fr, 20 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x20S",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x20C",
+        "code": "AHDC8.5x20C",
+        "enquiryLabel": "AHDC8.5x20C (Triple Lumen, 8.5 Fr, 20 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x20C",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC8.5x20PC",
+        "code": "AHDC8.5x20PC",
+        "enquiryLabel": "AHDC8.5x20PC (Triple Lumen, 8.5 Fr, 20 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC8.5x20PC",
+          "lumen": "Triple",
+          "frenchSize": "8.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x13S",
+        "code": "AHDC11.5x13S",
+        "enquiryLabel": "AHDC11.5x13S (Triple Lumen, 11.5 Fr, 13 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13S",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x13C",
+        "code": "AHDC11.5x13C",
+        "enquiryLabel": "AHDC11.5x13C (Triple Lumen, 11.5 Fr, 13 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13C",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x13PC",
+        "code": "AHDC11.5x13PC",
+        "enquiryLabel": "AHDC11.5x13PC (Triple Lumen, 11.5 Fr, 13 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13PC",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x13.5S",
+        "code": "AHDC11.5x13.5S",
+        "enquiryLabel": "AHDC11.5x13.5S (Triple Lumen, 11.5 Fr, 13.5 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13.5S",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x13.5C",
+        "code": "AHDC11.5x13.5C",
+        "enquiryLabel": "AHDC11.5x13.5C (Triple Lumen, 11.5 Fr, 13.5 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13.5C",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x13.5PC",
+        "code": "AHDC11.5x13.5PC",
+        "enquiryLabel": "AHDC11.5x13.5PC (Triple Lumen, 11.5 Fr, 13.5 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x13.5PC",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x15S",
+        "code": "AHDC11.5x15S",
+        "enquiryLabel": "AHDC11.5x15S (Triple Lumen, 11.5 Fr, 15 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x15S",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x15C",
+        "code": "AHDC11.5x15C",
+        "enquiryLabel": "AHDC11.5x15C (Triple Lumen, 11.5 Fr, 15 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x15C",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x15PC",
+        "code": "AHDC11.5x15PC",
+        "enquiryLabel": "AHDC11.5x15PC (Triple Lumen, 11.5 Fr, 15 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x15PC",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x16S",
+        "code": "AHDC11.5x16S",
+        "enquiryLabel": "AHDC11.5x16S (Triple Lumen, 11.5 Fr, 16 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x16S",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x16C",
+        "code": "AHDC11.5x16C",
+        "enquiryLabel": "AHDC11.5x16C (Triple Lumen, 11.5 Fr, 16 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x16C",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x16PC",
+        "code": "AHDC11.5x16PC",
+        "enquiryLabel": "AHDC11.5x16PC (Triple Lumen, 11.5 Fr, 16 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x16PC",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x19S",
+        "code": "AHDC11.5x19S",
+        "enquiryLabel": "AHDC11.5x19S (Triple Lumen, 11.5 Fr, 19 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x19S",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x19C",
+        "code": "AHDC11.5x19C",
+        "enquiryLabel": "AHDC11.5x19C (Triple Lumen, 11.5 Fr, 19 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x19C",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x19PC",
+        "code": "AHDC11.5x19PC",
+        "enquiryLabel": "AHDC11.5x19PC (Triple Lumen, 11.5 Fr, 19 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x19PC",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x20S",
+        "code": "AHDC11.5x20S",
+        "enquiryLabel": "AHDC11.5x20S (Triple Lumen, 11.5 Fr, 20 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x20S",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x20C",
+        "code": "AHDC11.5x20C",
+        "enquiryLabel": "AHDC11.5x20C (Triple Lumen, 11.5 Fr, 20 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x20C",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC11.5x20PC",
+        "code": "AHDC11.5x20PC",
+        "enquiryLabel": "AHDC11.5x20PC (Triple Lumen, 11.5 Fr, 20 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC11.5x20PC",
+          "lumen": "Triple",
+          "frenchSize": "11.5 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x13S",
+        "code": "AHDC12x13S",
+        "enquiryLabel": "AHDC12x13S (Triple Lumen, 12 Fr, 13 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13S",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x13C",
+        "code": "AHDC12x13C",
+        "enquiryLabel": "AHDC12x13C (Triple Lumen, 12 Fr, 13 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13C",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x13PC",
+        "code": "AHDC12x13PC",
+        "enquiryLabel": "AHDC12x13PC (Triple Lumen, 12 Fr, 13 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13PC",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x13.5S",
+        "code": "AHDC12x13.5S",
+        "enquiryLabel": "AHDC12x13.5S (Triple Lumen, 12 Fr, 13.5 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13.5S",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x13.5C",
+        "code": "AHDC12x13.5C",
+        "enquiryLabel": "AHDC12x13.5C (Triple Lumen, 12 Fr, 13.5 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13.5C",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x13.5PC",
+        "code": "AHDC12x13.5PC",
+        "enquiryLabel": "AHDC12x13.5PC (Triple Lumen, 12 Fr, 13.5 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x13.5PC",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "13.5 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x15S",
+        "code": "AHDC12x15S",
+        "enquiryLabel": "AHDC12x15S (Triple Lumen, 12 Fr, 15 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x15S",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x15C",
+        "code": "AHDC12x15C",
+        "enquiryLabel": "AHDC12x15C (Triple Lumen, 12 Fr, 15 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x15C",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x15PC",
+        "code": "AHDC12x15PC",
+        "enquiryLabel": "AHDC12x15PC (Triple Lumen, 12 Fr, 15 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x15PC",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "15 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x16S",
+        "code": "AHDC12x16S",
+        "enquiryLabel": "AHDC12x16S (Triple Lumen, 12 Fr, 16 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x16S",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x16C",
+        "code": "AHDC12x16C",
+        "enquiryLabel": "AHDC12x16C (Triple Lumen, 12 Fr, 16 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x16C",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x16PC",
+        "code": "AHDC12x16PC",
+        "enquiryLabel": "AHDC12x16PC (Triple Lumen, 12 Fr, 16 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x16PC",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "16 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x19S",
+        "code": "AHDC12x19S",
+        "enquiryLabel": "AHDC12x19S (Triple Lumen, 12 Fr, 19 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x19S",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x19C",
+        "code": "AHDC12x19C",
+        "enquiryLabel": "AHDC12x19C (Triple Lumen, 12 Fr, 19 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x19C",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x19PC",
+        "code": "AHDC12x19PC",
+        "enquiryLabel": "AHDC12x19PC (Triple Lumen, 12 Fr, 19 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x19PC",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "19 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x20S",
+        "code": "AHDC12x20S",
+        "enquiryLabel": "AHDC12x20S (Triple Lumen, 12 Fr, 20 cm, Straight)",
+        "lumen": "Triple",
+        "type": "Straight",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x20S",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Straight (S)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x20C",
+        "code": "AHDC12x20C",
+        "enquiryLabel": "AHDC12x20C (Triple Lumen, 12 Fr, 20 cm, Curved)",
+        "lumen": "Triple",
+        "type": "Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x20C",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Curved (C)"
+        }
+      },
+      {
+        "internalKey": "triple-AHDC12x20PC",
+        "code": "AHDC12x20PC",
+        "enquiryLabel": "AHDC12x20PC (Triple Lumen, 12 Fr, 20 cm, Pre-curved)",
+        "lumen": "Triple",
+        "type": "Pre-curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "AHDC12x20PC",
+          "lumen": "Triple",
+          "frenchSize": "12 Fr",
+          "lengthCm": "20 cm",
+          "tip": "Pre-curved (PC)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "slug": "altracath-long-term-hemodialysis-catheter",
+    "name": "Altracath™ Long-Term Hemodialysis Catheter",
+    "displayTitle": "Altracath™ Long-Term Hemodialysis Catheter (Tunnelled, Cuffed, Double Lumen)",
+    "productLine": "Altracath",
+    "categorySlug": "hemodialysis-catheters",
+    "featured": true,
+    "shortDescription": "14.5 Fr tunnelled, cuffed double-lumen catheter with Dacron cuff and soft rounded tip with side holes.",
+    "overview": "Altracath™ Long-Term Hemodialysis Catheter features a tunnelled and cuffed double-lumen architecture with a Dacron cuff for secure fixation, non-thrombogenic kink-resistant biocompatible construction, and soft rounded tip with side holes.",
+    "features": [
+      "Tunnelled and cuffed design",
+      "Dacron cuff for secure fixation",
+      "Soft rounded tip with side holes",
+      "Radiopaque, non-thrombogenic, kink-resistant biocompatible material",
+      "High flow performance"
+    ],
+    "indications": [
+      "Long-term hemodialysis access",
+      "Chronic kidney disease (CKD)",
+      "End-stage renal disease (ESRD)",
+      "Patients requiring prolonged vascular access"
+    ],
+    "clinicalClaims": [],
+    "kitContents": [],
+    "packContents": [],
+    "storageInfo": "",
+    "sterilization": "",
+    "packaging": "",
+    "codeFormat": "ALHDC + 145 (Fr) + cuff-to-tip length",
+    "masterConfirmNote": "",
+    "tags": [
+      "ALHDC",
+      "Altracath",
+      "long-term catheter",
+      "tunnelled",
+      "cuffed",
+      "Dacron",
+      "14.5 Fr",
+      "ESRD",
+      "CKD"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altracath-long-term-catheter-sm.webp",
+        "lg": "/images/products/altracath-long-term-catheter-lg.webp",
+        "alt": "Altracath 14.5 Fr long-term tunnelled cuffed double-lumen hemodialysis catheter with venous and arterial clamps",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-long-term-kit-sm.webp",
+        "lg": "/images/products/altracath-long-term-kit-lg.webp",
+        "alt": "Altracath Long-Term Hemodialysis Catheter complete insertion kit with introducer needles, dilators, guidewire, syringes, and drape",
+        "width": 1200,
+        "height": 639,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Product Line",
+        "value": "Altracath™"
+      },
+      {
+        "label": "Configuration",
+        "value": "Tunnelled, cuffed, double lumen"
+      },
+      {
+        "label": "French Size",
+        "value": "14.5 Fr only"
+      },
+      {
+        "label": "Priming Volume",
+        "value": "1.6 cc arterial / 1.6 cc venous"
+      },
+      {
+        "label": "Tip Styles",
+        "value": "Straight / Pre-curved"
+      },
+      {
+        "label": "Fixation",
+        "value": "Dacron cuff"
+      },
+      {
+        "label": "Product Code Format",
+        "value": "ALHDC + 145 (Fr) + cuff-to-tip length"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "code",
+        "label": "Product Code",
+        "type": "text"
+      },
+      {
+        "key": "frenchSize",
+        "label": "French Size",
+        "type": "text"
+      },
+      {
+        "key": "cuffToTip",
+        "label": "Cuff-to-Tip",
+        "type": "text"
+      },
+      {
+        "key": "totalLength",
+        "label": "Total Length",
+        "type": "text"
+      },
+      {
+        "key": "tipOptions",
+        "label": "Tip Options",
+        "type": "text"
+      },
+      {
+        "key": "primingVolume",
+        "label": "Priming Volume",
+        "type": "text"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "double-ALHDC14519",
+        "code": "ALHDC14519",
+        "enquiryLabel": "ALHDC14519 (14.5 Fr, Cuff-to-Tip 19 cm, Total 24 cm)",
+        "lumen": "Double",
+        "type": "Tunnelled / Cuffed",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "ALHDC14519",
+          "frenchSize": "14.5 Fr",
+          "cuffToTip": "19 cm",
+          "totalLength": "24 cm",
+          "tipOptions": "Straight / Pre-curved",
+          "primingVolume": "1.6 cc arterial / 1.6 cc venous"
+        }
+      },
+      {
+        "internalKey": "double-ALHDC14523",
+        "code": "ALHDC14523",
+        "enquiryLabel": "ALHDC14523 (14.5 Fr, Cuff-to-Tip 23 cm, Total 28 cm)",
+        "lumen": "Double",
+        "type": "Tunnelled / Cuffed",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "ALHDC14523",
+          "frenchSize": "14.5 Fr",
+          "cuffToTip": "23 cm",
+          "totalLength": "28 cm",
+          "tipOptions": "Straight / Pre-curved",
+          "primingVolume": "1.6 cc arterial / 1.6 cc venous"
+        }
+      },
+      {
+        "internalKey": "double-ALHDC14528",
+        "code": "ALHDC14528",
+        "enquiryLabel": "ALHDC14528 (14.5 Fr, Cuff-to-Tip 28 cm, Total 33 cm)",
+        "lumen": "Double",
+        "type": "Tunnelled / Cuffed",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "ALHDC14528",
+          "frenchSize": "14.5 Fr",
+          "cuffToTip": "28 cm",
+          "totalLength": "33 cm",
+          "tipOptions": "Straight / Pre-curved",
+          "primingVolume": "1.6 cc arterial / 1.6 cc venous"
+        }
+      },
+      {
+        "internalKey": "double-ALHDC14531",
+        "code": "ALHDC14531",
+        "enquiryLabel": "ALHDC14531 (14.5 Fr, Cuff-to-Tip 31 cm, Total 36 cm)",
+        "lumen": "Double",
+        "type": "Tunnelled / Cuffed",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "code": "ALHDC14531",
+          "frenchSize": "14.5 Fr",
+          "cuffToTip": "31 cm",
+          "totalLength": "36 cm",
+          "tipOptions": "Straight / Pre-curved",
+          "primingVolume": "1.6 cc arterial / 1.6 cc venous"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "slug": "altracath-central-venous-catheter",
+    "name": "Altracath™ Central Venous Catheter (CVC)",
+    "displayTitle": "Altracath™ Central Venous Catheter (CVC)",
+    "productLine": "Altracath",
+    "categorySlug": "central-venous-catheters",
+    "featured": true,
+    "shortDescription": "Polyurethane soft-tip CVC in 8.5, 11.5 & 12 Fr with nitinol guidewire and full placement kit.",
+    "overview": "Altracath™ Central Venous Catheter is manufactured from biocompatible polyurethane with a soft tip and radiopaque line for fluoroscopy visibility, supplied as an EO-sterile, non-pyrogenic kit in single, double, and triple lumen configurations.",
+    "features": [
+      "Polyurethane material with soft tip",
+      "Sizes: 8.5 Fr, 11.5 Fr, 12 Fr",
+      "Lengths: 10, 13, 15, 16, 20 cm",
+      "Straight and curved configurations",
+      "Single, double, and triple lumen",
+      "Radiopaque line for fluoroscopy visibility",
+      "Sterile (EO), non-pyrogenic"
+    ],
+    "indications": [],
+    "clinicalClaims": [
+      "Safe and secure (smooth placement)",
+      "Precision guidance",
+      "High quality (biocompatible materials)",
+      "Patient comfort (soft, flexible)"
+    ],
+    "kitContents": [
+      "CVC catheter",
+      "Nitinol guidewire with advancer",
+      "Introducer needle",
+      "Scalpel",
+      "Injection needle",
+      "Vessel dilator",
+      "Catheter fastener clamp",
+      "Clamp",
+      "Introducer hollow syringe",
+      "Injection cap"
+    ],
+    "packContents": [],
+    "storageInfo": "10 °C to 40 °C",
+    "sterilization": "Sterile (EO), non-pyrogenic",
+    "packaging": "Complete CVC placement kit",
+    "codeFormat": "",
+    "masterConfirmNote": "",
+    "tags": [
+      "CVC",
+      "Altracath",
+      "central venous catheter",
+      "polyurethane",
+      "nitinol guidewire",
+      "fluoroscopy",
+      "single lumen",
+      "double lumen",
+      "triple lumen"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altracath-cvc-kit-sm.webp",
+        "lg": "/images/products/altracath-cvc-kit-lg.webp",
+        "alt": "Altracath Central Venous Catheter kit containing multi-lumen CVC, nitinol guidewire with advancer, dilator, introducer needle, syringe, and scalpel",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-catheter-sm.webp",
+        "lg": "/images/products/altracath-cvc-catheter-lg.webp",
+        "alt": "Close-up of Altracath Central Venous Catheter shaft with radiopaque line, fastener clamp, and luer hub",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Product Line",
+        "value": "Altracath™"
+      },
+      {
+        "label": "Material",
+        "value": "Biocompatible polyurethane"
+      },
+      {
+        "label": "French Sizes",
+        "value": "8.5 Fr, 11.5 Fr, 12 Fr"
+      },
+      {
+        "label": "Available Lengths",
+        "value": "10, 13, 15, 16, 20 cm"
+      },
+      {
+        "label": "Lumen Configurations",
+        "value": "Single, Double, Triple lumen"
+      },
+      {
+        "label": "Tip Styles",
+        "value": "Straight and Curved"
+      },
+      {
+        "label": "Fluoroscopy",
+        "value": "Radiopaque line"
+      },
+      {
+        "label": "Sterilization",
+        "value": "Sterile (EO), non-pyrogenic"
+      },
+      {
+        "label": "Storage",
+        "value": "10 °C to 40 °C"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "configuration",
+        "label": "Configuration",
+        "type": "text"
+      },
+      {
+        "key": "frenchSize",
+        "label": "Size",
+        "type": "text"
+      },
+      {
+        "key": "lumen",
+        "label": "Lumen",
+        "type": "text"
+      },
+      {
+        "key": "lengths",
+        "label": "Available Lengths",
+        "type": "text"
+      },
+      {
+        "key": "tip",
+        "label": "Tip Options",
+        "type": "text"
+      },
+      {
+        "key": "code",
+        "label": "Product Code",
+        "type": "text"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "cvc-8.5fr-single",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 8.5 Fr Single Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Single",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "8.5 Fr — Single Lumen",
+          "frenchSize": "8.5 Fr",
+          "lumen": "Single",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-8.5fr-double",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 8.5 Fr Double Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Double",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "8.5 Fr — Double Lumen",
+          "frenchSize": "8.5 Fr",
+          "lumen": "Double",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-8.5fr-triple",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 8.5 Fr Triple Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Triple",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "8.5 Fr — Triple Lumen",
+          "frenchSize": "8.5 Fr",
+          "lumen": "Triple",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-11.5fr-single",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 11.5 Fr Single Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Single",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "11.5 Fr — Single Lumen",
+          "frenchSize": "11.5 Fr",
+          "lumen": "Single",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-11.5fr-double",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 11.5 Fr Double Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Double",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "11.5 Fr — Double Lumen",
+          "frenchSize": "11.5 Fr",
+          "lumen": "Double",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-11.5fr-triple",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 11.5 Fr Triple Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Triple",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "11.5 Fr — Triple Lumen",
+          "frenchSize": "11.5 Fr",
+          "lumen": "Triple",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-12fr-single",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 12 Fr Single Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Single",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "12 Fr — Single Lumen",
+          "frenchSize": "12 Fr",
+          "lumen": "Single",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-12fr-double",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 12 Fr Double Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Double",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "12 Fr — Double Lumen",
+          "frenchSize": "12 Fr",
+          "lumen": "Double",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "cvc-12fr-triple",
+        "code": "",
+        "enquiryLabel": "Altracath CVC 12 Fr Triple Lumen (Lengths: 10/13/15/16/20 cm, Straight/Curved)",
+        "lumen": "Triple",
+        "type": "Straight / Curved",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "12 Fr — Triple Lumen",
+          "frenchSize": "12 Fr",
+          "lumen": "Triple",
+          "lengths": "10, 13, 15, 16, 20 cm",
+          "tip": "Straight / Curved",
+          "code": "Code on Request"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "slug": "altraflow-av-fistula-needle",
+    "name": "AltraFlow™ AV Fistula Needle",
+    "displayTitle": "AltraFlow™ AV Fistula Needle (with Back-Eye Cut)",
+    "productLine": "AltraFlow",
+    "categorySlug": "av-fistula-needles",
+    "featured": true,
+    "shortDescription": "Arteriovenous fistula needle for hemodialysis with back-eye cut, rotating or fixed wings, and EO sterility.",
+    "overview": "AltraFlow™ AV Fistula Needle is designed for reliable and safe vascular access during hemodialysis, featuring a back-eye cut for optimal blood flow, smooth atraumatic needle tip, kink-resistant flexible tubing, and colour-coded gauges.",
+    "features": [
+      "Back-eye cut for optimal blood flow",
+      "Rotating or fixed wing options",
+      "Smooth atraumatic needle tip",
+      "Kink-resistant flexible tubing",
+      "Colour-coded for size identification",
+      "Sterile single-use (EO)"
+    ],
+    "indications": ["Arteriovenous (AV) vascular access for hemodialysis"],
+    "clinicalClaims": [],
+    "kitContents": [],
+    "packContents": ["Individual sterile pack", "Box quantity: 50 pieces"],
+    "storageInfo": "",
+    "sterilization": "Ethylene Oxide (EO), single use only",
+    "packaging": "Individual sterile pack; 50 pieces per box",
+    "codeFormat": "",
+    "masterConfirmNote": "",
+    "tags": [
+      "AFN",
+      "AltraFlow",
+      "AV fistula needle",
+      "back-eye cut",
+      "15G",
+      "16G",
+      "17G",
+      "rotating wing",
+      "fixed wing",
+      "hemodialysis"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altraflow-av-fistula-needle-sm.webp",
+        "lg": "/images/products/altraflow-av-fistula-needle-lg.webp",
+        "alt": "AltraFlow AV Fistula Needles with green wings, arterial red and venous blue clamps, and back-eye cut detail",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altraflow-av-fistula-needle-detail-sm.webp",
+        "lg": "/images/products/altraflow-av-fistula-needle-detail-lg.webp",
+        "alt": "Close-up of AltraFlow AV Fistula Needle green wing and back-eye cut tip",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Product Line",
+        "value": "AltraFlow™"
+      },
+      {
+        "label": "Material",
+        "value": "Medical grade, biocompatible"
+      },
+      {
+        "label": "Needle Design",
+        "value": "With back-eye cut"
+      },
+      {
+        "label": "Wing Options",
+        "value": "Rotating Wing / Fixed Wing"
+      },
+      {
+        "label": "Sterilization",
+        "value": "Ethylene Oxide (EO)"
+      },
+      {
+        "label": "Use",
+        "value": "Single use only"
+      },
+      {
+        "label": "Packaging",
+        "value": "Individual sterile pack"
+      },
+      {
+        "label": "Box Quantity",
+        "value": "50 pieces"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "code",
+        "label": "Product Code",
+        "type": "text"
+      },
+      {
+        "key": "gauge",
+        "label": "Gauge",
+        "type": "text"
+      },
+      {
+        "key": "length",
+        "label": "Length",
+        "type": "text"
+      },
+      {
+        "key": "wing",
+        "label": "Wing",
+        "type": "text"
+      },
+      {
+        "key": "colour",
+        "label": "Wing Colour",
+        "type": "color"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "afn-AFN-16RW",
+        "code": "AFN-16RW",
+        "enquiryLabel": "AFN-16RW (16G, 01 inch, Rotating Wing, Green)",
+        "lumen": "",
+        "type": "Rotating Wing",
+        "colorName": "Green",
+        "colorHex": "#12A150",
+        "attributes": {
+          "code": "AFN-16RW",
+          "gauge": "16G",
+          "length": "01 inch",
+          "wing": "Rotating Wing",
+          "colour": "Green"
+        }
+      },
+      {
+        "internalKey": "afn-AFN-16FW",
+        "code": "AFN-16FW",
+        "enquiryLabel": "AFN-16FW (16G, 01 inch, Fixed Wing, Green)",
+        "lumen": "",
+        "type": "Fixed Wing",
+        "colorName": "Green",
+        "colorHex": "#12A150",
+        "attributes": {
+          "code": "AFN-16FW",
+          "gauge": "16G",
+          "length": "01 inch",
+          "wing": "Fixed Wing",
+          "colour": "Green"
+        }
+      },
+      {
+        "internalKey": "afn-AFN-17RW",
+        "code": "AFN-17RW",
+        "enquiryLabel": "AFN-17RW (17G, 01 inch, Rotating Wing, Orange)",
+        "lumen": "",
+        "type": "Rotating Wing",
+        "colorName": "Orange",
+        "colorHex": "#F97316",
+        "attributes": {
+          "code": "AFN-17RW",
+          "gauge": "17G",
+          "length": "01 inch",
+          "wing": "Rotating Wing",
+          "colour": "Orange"
+        }
+      },
+      {
+        "internalKey": "afn-AFN-17FW",
+        "code": "AFN-17FW",
+        "enquiryLabel": "AFN-17FW (17G, 01 inch, Fixed Wing, Orange)",
+        "lumen": "",
+        "type": "Fixed Wing",
+        "colorName": "Orange",
+        "colorHex": "#F97316",
+        "attributes": {
+          "code": "AFN-17FW",
+          "gauge": "17G",
+          "length": "01 inch",
+          "wing": "Fixed Wing",
+          "colour": "Orange"
+        }
+      },
+      {
+        "internalKey": "afn-AFN-15RW",
+        "code": "AFN-15RW",
+        "enquiryLabel": "AFN-15RW (15G, 01 inch, Rotating Wing, Blue)",
+        "lumen": "",
+        "type": "Rotating Wing",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "attributes": {
+          "code": "AFN-15RW",
+          "gauge": "15G",
+          "length": "01 inch",
+          "wing": "Rotating Wing",
+          "colour": "Blue"
+        }
+      },
+      {
+        "internalKey": "afn-AFN-15FW",
+        "code": "AFN-15FW",
+        "enquiryLabel": "AFN-15FW (15G, 01 inch, Fixed Wing, Blue)",
+        "lumen": "",
+        "type": "Fixed Wing",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "attributes": {
+          "code": "AFN-15FW",
+          "gauge": "15G",
+          "length": "01 inch",
+          "wing": "Fixed Wing",
+          "colour": "Blue"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "slug": "altraflow-blood-tubing",
+    "name": "AltraFlow™ Blood Tubing",
+    "displayTitle": "AltraFlow™ Blood Tubing (Hemodialysis Blood Lines)",
+    "productLine": "AltraFlow",
+    "categorySlug": "blood-tubing",
+    "featured": true,
+    "shortDescription": "Medical-grade transparent PVC hemodialysis blood lines with colour-coded connectors and DEHP/latex-free options.",
+    "overview": "AltraFlow™ Blood Tubing delivers smooth, uninterrupted extracorporeal blood flow using medical-grade PVC with a smooth inner surface, precision-moulded leak-proof connectors, and integrated injection and sampling ports.",
+    "features": [
+      "Medical-grade PVC",
+      "Smooth inner surface to minimise blood cell damage and clot formation",
+      "Transparent tubing",
+      "Colour-coded arterial and venous lines",
+      "Precision-moulded leak-proof connectors",
+      "Integrated injection and sampling ports",
+      "Kink-resistant",
+      "Sterile, non-pyrogenic, single use",
+      "Compatible with most standard hemodialysis machines",
+      "DEHP-free and latex-free options available"
+    ],
+    "indications": ["Extracorporeal hemodialysis blood line circuit"],
+    "clinicalClaims": [],
+    "kitContents": [],
+    "packContents": [],
+    "storageInfo": "10 °C to 40 °C",
+    "sterilization": "Sterile (EO), non-pyrogenic, single use",
+    "packaging": "Individual sterile pack",
+    "codeFormat": "",
+    "masterConfirmNote": "",
+    "tags": [
+      "AltraFlow",
+      "blood tubing",
+      "hemodialysis blood lines",
+      "pre-pump",
+      "post-pump",
+      "TP",
+      "filter",
+      "PVC",
+      "DEHP-free",
+      "latex-free"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altraflow-blood-tubing-sm.webp",
+        "lg": "/images/products/altraflow-blood-tubing-lg.webp",
+        "alt": "AltraFlow hemodialysis blood tubing set with colour-coded arterial and venous lines and injection ports",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Product Line",
+        "value": "AltraFlow™"
+      },
+      {
+        "label": "Material",
+        "value": "Medical-grade transparent PVC"
+      },
+      {
+        "label": "Options",
+        "value": "DEHP-free and latex-free options available"
+      },
+      {
+        "label": "Configurations",
+        "value": "Pre-Pump / Post-Pump; with TP; with TP & Filter"
+      },
+      {
+        "label": "Compatibility",
+        "value": "Most standard hemodialysis machines"
+      },
+      {
+        "label": "Sterilization",
+        "value": "Sterile (EO), non-pyrogenic, single use"
+      },
+      {
+        "label": "Storage",
+        "value": "10 °C to 40 °C"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "configuration",
+        "label": "Configuration",
+        "type": "text"
+      },
+      {
+        "key": "pumpPosition",
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "key": "compatibility",
+        "label": "Compatibility",
+        "type": "text"
+      },
+      {
+        "key": "code",
+        "label": "Product Code",
+        "type": "text"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "bt-pre-pump",
+        "code": "",
+        "enquiryLabel": "AltraFlow Blood Tubing — Pre-Pump",
+        "lumen": "",
+        "type": "Pre-Pump",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Pre-Pump",
+          "pumpPosition": "Pre-Pump",
+          "compatibility": "Most standard hemodialysis machines",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "bt-post-pump",
+        "code": "",
+        "enquiryLabel": "AltraFlow Blood Tubing — Post-Pump",
+        "lumen": "",
+        "type": "Post-Pump",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Post-Pump",
+          "pumpPosition": "Post-Pump",
+          "compatibility": "Most standard hemodialysis machines",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "bt-pre-pump-with-tp",
+        "code": "",
+        "enquiryLabel": "AltraFlow Blood Tubing — Pre-Pump with TP",
+        "lumen": "",
+        "type": "Pre-Pump",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Pre-Pump with TP",
+          "pumpPosition": "Pre-Pump",
+          "compatibility": "Most standard hemodialysis machines",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "bt-post-pump-with-tp",
+        "code": "",
+        "enquiryLabel": "AltraFlow Blood Tubing — Post-Pump with TP",
+        "lumen": "",
+        "type": "Post-Pump",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Post-Pump with TP",
+          "pumpPosition": "Post-Pump",
+          "compatibility": "Most standard hemodialysis machines",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "bt-pre-pump-with-tp-and-filter",
+        "code": "",
+        "enquiryLabel": "AltraFlow Blood Tubing — Pre-Pump with TP & Filter",
+        "lumen": "",
+        "type": "Pre-Pump",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Pre-Pump with TP & Filter",
+          "pumpPosition": "Pre-Pump",
+          "compatibility": "Most standard hemodialysis machines",
+          "code": "Code on Request"
+        }
+      },
+      {
+        "internalKey": "bt-post-pump-with-tp-and-filter",
+        "code": "",
+        "enquiryLabel": "AltraFlow Blood Tubing — Post-Pump with TP & Filter",
+        "lumen": "",
+        "type": "Post-Pump",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Post-Pump with TP & Filter",
+          "pumpPosition": "Post-Pump",
+          "compatibility": "Most standard hemodialysis machines",
+          "code": "Code on Request"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "slug": "altracore-disposable-core-biopsy-gun",
+    "name": "AltraCore™ Disposable Core Biopsy Gun",
+    "displayTitle": "AltraCore™ Disposable Core Biopsy Gun",
+    "productLine": "AltraCore",
+    "categorySlug": "biopsy-solutions",
+    "featured": true,
+    "shortDescription": "Single-use, spring-loaded, fully automatic core biopsy gun with echogenic tip and 19 mm sample notch.",
+    "overview": "AltraCore™ Disposable Core Biopsy Gun is a single-use, spring-loaded, fully automatic core biopsy instrument equipped with an echogenic centimetre-marked needle, 19 mm sample notch, and dual 10 mm / 20 mm throw lengths.",
+    "features": [
+      "Single-use, spring-loaded, fully automatic",
+      "Echogenic needle tip",
+      "Centimetre-marked needle",
+      "19 mm sample notch",
+      "Ergonomic design",
+      "ETO sterile",
+      "Throw length: 10 mm / 20 mm",
+      "Gauges: 14, 16, 18, 20",
+      "Working length: 10 to 20 cm"
+    ],
+    "indications": [
+      "Liver biopsies",
+      "Kidney biopsies",
+      "Lung biopsies",
+      "Breast biopsies",
+      "Lymph node biopsies",
+      "Soft tissue and other solid organ biopsies"
+    ],
+    "clinicalClaims": [],
+    "kitContents": [],
+    "packContents": [
+      "1 biopsy gun",
+      "1 pre-loaded biopsy needle",
+      "1 protective sheath",
+      "1 IFU"
+    ],
+    "storageInfo": "",
+    "sterilization": "ETO sterile, single use",
+    "packaging": "1 biopsy gun, 1 pre-loaded biopsy needle, 1 protective sheath, 1 IFU",
+    "codeFormat": "ABG/ + Gauge + Working length (cm) (e.g., ABG/1410)",
+    "masterConfirmNote": "",
+    "tags": [
+      "ABG",
+      "AltraCore",
+      "core biopsy gun",
+      "biopsy",
+      "14G",
+      "16G",
+      "18G",
+      "20G",
+      "echogenic",
+      "spring-loaded"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altracore-biopsy-pack-sm.webp",
+        "lg": "/images/products/altracore-biopsy-pack-lg.webp",
+        "alt": "AltraCore Disposable Core Biopsy Gun, centimetre-marked pre-loaded biopsy needle, and protective sheath",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracore-biopsy-gun-sm.webp",
+        "lg": "/images/products/altracore-biopsy-gun-lg.webp",
+        "alt": "Clinical handling view of AltraCore spring-loaded disposable core biopsy gun with depth-marked needle",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Product Line",
+        "value": "AltraCore™"
+      },
+      {
+        "label": "Mechanism",
+        "value": "Spring-loaded, fully automatic, single-use"
+      },
+      {
+        "label": "Throw Length",
+        "value": "10 mm / 20 mm"
+      },
+      {
+        "label": "Sample Notch",
+        "value": "19 mm"
+      },
+      {
+        "label": "Available Gauges",
+        "value": "14G, 16G, 18G, 20G"
+      },
+      {
+        "label": "Working Lengths",
+        "value": "10 cm, 16 cm, 20 cm"
+      },
+      {
+        "label": "Needle Markings",
+        "value": "Centimetre-marked with echogenic tip"
+      },
+      {
+        "label": "Sterilization",
+        "value": "ETO sterile"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "code",
+        "label": "REF",
+        "type": "text"
+      },
+      {
+        "key": "gauge",
+        "label": "Gauge",
+        "type": "text"
+      },
+      {
+        "key": "length",
+        "label": "Length",
+        "type": "text"
+      },
+      {
+        "key": "hubColour",
+        "label": "Hub Colour",
+        "type": "color"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "abg-abg-1410",
+        "code": "ABG/1410",
+        "enquiryLabel": "ABG/1410 (14G, 10 cm, Green Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Green",
+        "colorHex": "#12A150",
+        "attributes": {
+          "code": "ABG/1410",
+          "gauge": "14G",
+          "length": "10 cm",
+          "hubColour": "Green"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1416",
+        "code": "ABG/1416",
+        "enquiryLabel": "ABG/1416 (14G, 16 cm, Green Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Green",
+        "colorHex": "#12A150",
+        "attributes": {
+          "code": "ABG/1416",
+          "gauge": "14G",
+          "length": "16 cm",
+          "hubColour": "Green"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1420",
+        "code": "ABG/1420",
+        "enquiryLabel": "ABG/1420 (14G, 20 cm, Green Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Green",
+        "colorHex": "#12A150",
+        "attributes": {
+          "code": "ABG/1420",
+          "gauge": "14G",
+          "length": "20 cm",
+          "hubColour": "Green"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1610",
+        "code": "ABG/1610",
+        "enquiryLabel": "ABG/1610 (16G, 10 cm, Blue Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "attributes": {
+          "code": "ABG/1610",
+          "gauge": "16G",
+          "length": "10 cm",
+          "hubColour": "Blue"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1616",
+        "code": "ABG/1616",
+        "enquiryLabel": "ABG/1616 (16G, 16 cm, Blue Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "attributes": {
+          "code": "ABG/1616",
+          "gauge": "16G",
+          "length": "16 cm",
+          "hubColour": "Blue"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1620",
+        "code": "ABG/1620",
+        "enquiryLabel": "ABG/1620 (16G, 20 cm, Blue Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "attributes": {
+          "code": "ABG/1620",
+          "gauge": "16G",
+          "length": "20 cm",
+          "hubColour": "Blue"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1810",
+        "code": "ABG/1810",
+        "enquiryLabel": "ABG/1810 (18G, 10 cm, Lilac Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Lilac",
+        "colorHex": "#A855F7",
+        "attributes": {
+          "code": "ABG/1810",
+          "gauge": "18G",
+          "length": "10 cm",
+          "hubColour": "Lilac"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1816",
+        "code": "ABG/1816",
+        "enquiryLabel": "ABG/1816 (18G, 16 cm, Lilac Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Lilac",
+        "colorHex": "#A855F7",
+        "attributes": {
+          "code": "ABG/1816",
+          "gauge": "18G",
+          "length": "16 cm",
+          "hubColour": "Lilac"
+        }
+      },
+      {
+        "internalKey": "abg-abg-1820",
+        "code": "ABG/1820",
+        "enquiryLabel": "ABG/1820 (18G, 20 cm, Lilac Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Lilac",
+        "colorHex": "#A855F7",
+        "attributes": {
+          "code": "ABG/1820",
+          "gauge": "18G",
+          "length": "20 cm",
+          "hubColour": "Lilac"
+        }
+      },
+      {
+        "internalKey": "abg-abg-2010",
+        "code": "ABG/2010",
+        "enquiryLabel": "ABG/2010 (20G, 10 cm, Yellow Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "attributes": {
+          "code": "ABG/2010",
+          "gauge": "20G",
+          "length": "10 cm",
+          "hubColour": "Yellow"
+        }
+      },
+      {
+        "internalKey": "abg-abg-2016",
+        "code": "ABG/2016",
+        "enquiryLabel": "ABG/2016 (20G, 16 cm, Yellow Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "attributes": {
+          "code": "ABG/2016",
+          "gauge": "20G",
+          "length": "16 cm",
+          "hubColour": "Yellow"
+        }
+      },
+      {
+        "internalKey": "abg-abg-2020",
+        "code": "ABG/2020",
+        "enquiryLabel": "ABG/2020 (20G, 20 cm, Yellow Hub)",
+        "lumen": "",
+        "type": "Core Biopsy Gun",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "attributes": {
+          "code": "ABG/2020",
+          "gauge": "20G",
+          "length": "20 cm",
+          "hubColour": "Yellow"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p7",
+    "slug": "introducer-needle",
+    "name": "Introducer Needle",
+    "displayTitle": "Introducer Needle",
+    "productLine": "ALTRANIX",
+    "categorySlug": "vascular-access-accessories",
+    "featured": false,
+    "shortDescription": "Kink-resistant stainless steel percutaneous introducer needles across 18 Square, Round, Y-shape, Jelco, and Transseptal variants.",
+    "overview": "ALTRANIX® Introducer Needles are constructed with a sharp smooth tip and kink-resistant stainless steel cannula, offered across 18 sterile single-use vascular configurations with colour-coded hubs and standard bevel or atraumatic blunt tips.",
+    "features": [
+      "Sharp smooth tip",
+      "Kink-resistant stainless steel cannula",
+      "Configurations: Square, Round, Y-shape, Jelco, Transseptal",
+      "Colour-coded hubs",
+      "Bevel tip (standard) and blunt tip (atraumatic)",
+      "Sterile single-use (EO)"
+    ],
+    "indications": [
+      "Percutaneous introduction of guidewires, catheters and other interventional devices in vascular procedures"
+    ],
+    "clinicalClaims": [],
+    "kitContents": [],
+    "packContents": [],
+    "storageInfo": "",
+    "sterilization": "Sterile single-use (EO)",
+    "packaging": "Individual sterile pack",
+    "codeFormat": "",
+    "masterConfirmNote": "",
+    "tags": [
+      "introducer needle",
+      "square hub",
+      "round hub",
+      "Y shape",
+      "Jelco",
+      "transseptal",
+      "pediatric",
+      "blunt needle",
+      "vascular access"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/introducer-needle-sm.webp",
+        "lg": "/images/products/introducer-needle-lg.webp",
+        "alt": "ALTRANIX percutaneous introducer needles showing Square hub, Round hub, Y-shape hub, and kink-resistant stainless steel cannulas",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Cannula Material",
+        "value": "Kink-resistant stainless steel"
+      },
+      {
+        "label": "Configurations",
+        "value": "Square, Round, Pediatric, Blunt, Y-shape, Jelco, Transseptal"
+      },
+      {
+        "label": "Tip Styles",
+        "value": "Bevel tip (standard) and blunt tip (atraumatic)"
+      },
+      {
+        "label": "Hub Identification",
+        "value": "Colour-coded hubs"
+      },
+      {
+        "label": "Sterilization",
+        "value": "Sterile single-use (EO)"
+      },
+      {
+        "label": "Variants",
+        "value": "18 catalogued configurations"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "itemNo",
+        "label": "No.",
+        "type": "text"
+      },
+      {
+        "key": "variantName",
+        "label": "Specification",
+        "type": "text"
+      },
+      {
+        "key": "configuration",
+        "label": "Configuration",
+        "type": "text"
+      },
+      {
+        "key": "gauge",
+        "label": "Gauge",
+        "type": "text"
+      },
+      {
+        "key": "length",
+        "label": "Length",
+        "type": "text"
+      },
+      {
+        "key": "hubColour",
+        "label": "Hub Colour",
+        "type": "color"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "in-v1",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #1: Square Hub Pink 16Gx70mm",
+        "lumen": "",
+        "type": "Square Hub",
+        "colorName": "Pink",
+        "colorHex": "#EC4899",
+        "attributes": {
+          "itemNo": "#1",
+          "variantName": "Square Hub Pink 16Gx70mm",
+          "configuration": "Square Hub",
+          "gauge": "16G",
+          "length": "70 mm",
+          "hubColour": "Pink",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v2",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #2: Square Hub White 16Gx70",
+        "lumen": "",
+        "type": "Square Hub",
+        "colorName": "White",
+        "colorHex": "#F8FAFC",
+        "attributes": {
+          "itemNo": "#2",
+          "variantName": "Square Hub White 16Gx70",
+          "configuration": "Square Hub",
+          "gauge": "16G",
+          "length": "70 mm",
+          "hubColour": "White",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v3",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #3: Square Hub Pink 18Gx70",
+        "lumen": "",
+        "type": "Square Hub",
+        "colorName": "Pink",
+        "colorHex": "#EC4899",
+        "attributes": {
+          "itemNo": "#3",
+          "variantName": "Square Hub Pink 18Gx70",
+          "configuration": "Square Hub",
+          "gauge": "18G",
+          "length": "70 mm",
+          "hubColour": "Pink",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v4",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #4: Square Hub White 18Gx70",
+        "lumen": "",
+        "type": "Square Hub",
+        "colorName": "White",
+        "colorHex": "#F8FAFC",
+        "attributes": {
+          "itemNo": "#4",
+          "variantName": "Square Hub White 18Gx70",
+          "configuration": "Square Hub",
+          "gauge": "18G",
+          "length": "70 mm",
+          "hubColour": "White",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v5",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #5: Round Hub Pink 18Gx70",
+        "lumen": "",
+        "type": "Round Hub",
+        "colorName": "Pink",
+        "colorHex": "#EC4899",
+        "attributes": {
+          "itemNo": "#5",
+          "variantName": "Round Hub Pink 18Gx70",
+          "configuration": "Round Hub",
+          "gauge": "18G",
+          "length": "70 mm",
+          "hubColour": "Pink",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v6",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #6: Pediatric 20Gx40",
+        "lumen": "",
+        "type": "Pediatric",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#6",
+          "variantName": "Pediatric 20Gx40",
+          "configuration": "Pediatric",
+          "gauge": "20G",
+          "length": "40 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v7",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #7: Pediatric 21Gx40",
+        "lumen": "",
+        "type": "Pediatric",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#7",
+          "variantName": "Pediatric 21Gx40",
+          "configuration": "Pediatric",
+          "gauge": "21G",
+          "length": "40 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v8",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #8: Blunt Needle 20Gx100",
+        "lumen": "",
+        "type": "Blunt Needle",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#8",
+          "variantName": "Blunt Needle 20Gx100",
+          "configuration": "Blunt Needle",
+          "gauge": "20G",
+          "length": "100 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Blunt Tip (Atraumatic)"
+        }
+      },
+      {
+        "internalKey": "in-v9",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #9: Y Shape 20Gx40",
+        "lumen": "",
+        "type": "Y-Shape",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#9",
+          "variantName": "Y Shape 20Gx40",
+          "configuration": "Y-Shape",
+          "gauge": "20G",
+          "length": "40 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v10",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #10: Y Shape 18Gx70",
+        "lumen": "",
+        "type": "Y-Shape",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#10",
+          "variantName": "Y Shape 18Gx70",
+          "configuration": "Y-Shape",
+          "gauge": "18G",
+          "length": "70 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v11",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #11: Jelco White 18Gx32",
+        "lumen": "",
+        "type": "Jelco",
+        "colorName": "White",
+        "colorHex": "#F8FAFC",
+        "attributes": {
+          "itemNo": "#11",
+          "variantName": "Jelco White 18Gx32",
+          "configuration": "Jelco",
+          "gauge": "18G",
+          "length": "32 mm",
+          "hubColour": "White",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v12",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #12: Jelco 18Gx45",
+        "lumen": "",
+        "type": "Jelco",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#12",
+          "variantName": "Jelco 18Gx45",
+          "configuration": "Jelco",
+          "gauge": "18G",
+          "length": "45 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v13",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #13: Jelco 20Gx32",
+        "lumen": "",
+        "type": "Jelco",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#13",
+          "variantName": "Jelco 20Gx32",
+          "configuration": "Jelco",
+          "gauge": "20G",
+          "length": "32 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v14",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #14: Jelco 20Gx45",
+        "lumen": "",
+        "type": "Jelco",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#14",
+          "variantName": "Jelco 20Gx45",
+          "configuration": "Jelco",
+          "gauge": "20G",
+          "length": "45 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v15",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #15: Jelco 22Gx25",
+        "lumen": "",
+        "type": "Jelco",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#15",
+          "variantName": "Jelco 22Gx25",
+          "configuration": "Jelco",
+          "gauge": "22G",
+          "length": "25 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v16",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #16: Jelco 24Gx19",
+        "lumen": "",
+        "type": "Jelco",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#16",
+          "variantName": "Jelco 24Gx19",
+          "configuration": "Jelco",
+          "gauge": "24G",
+          "length": "19 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v17",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #17: Transseptal 18Gx71",
+        "lumen": "",
+        "type": "Transseptal",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#17",
+          "variantName": "Transseptal 18Gx71",
+          "configuration": "Transseptal",
+          "gauge": "18G",
+          "length": "71 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      },
+      {
+        "internalKey": "in-v18",
+        "code": "",
+        "enquiryLabel": "Introducer Needle #18: Transseptal 18Gx89",
+        "lumen": "",
+        "type": "Transseptal",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "itemNo": "#18",
+          "variantName": "Transseptal 18Gx89",
+          "configuration": "Transseptal",
+          "gauge": "18G",
+          "length": "89 mm",
+          "hubColour": "Colour-coded",
+          "tipType": "Bevel Tip (Standard)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "p8",
+    "slug": "altranix-nitinol-guidewire",
+    "name": "ALTRANIX® Nitinol Guidewire",
+    "displayTitle": "ALTRANIX® Nitinol Guidewire",
+    "productLine": "ALTRANIX",
+    "categorySlug": "vascular-access-accessories",
+    "featured": false,
+    "shortDescription": "Flexible 0.035 in nitinol core guidewire with J-tip distal configuration for catheter placement.",
+    "overview": "ALTRANIX® Nitinol Guidewire features a flexible nitinol core wire construction with a J-tip distal configuration designed for guidewire-assisted catheter placement. Product specifications and regulatory documentation available on request.",
+    "features": [
+      "Nitinol core",
+      "Flexible wire construction",
+      "J-tip (distal) configuration",
+      "Designed for guidewire-assisted catheter placement",
+      "Diameter: 0.035 in",
+      "Product specifications and regulatory documentation available on request"
+    ],
+    "indications": ["Guidewire-assisted catheter placement"],
+    "clinicalClaims": [],
+    "kitContents": [],
+    "packContents": [],
+    "storageInfo": "",
+    "sterilization": "",
+    "packaging": "",
+    "codeFormat": "",
+    "masterConfirmNote": "Product specifications and regulatory documentation available on request.",
+    "tags": [
+      "nitinol guidewire",
+      "J-tip",
+      "0.035 in",
+      "guidewire",
+      "catheter placement",
+      "vascular access"
+    ],
+    "images": [
+      {
+        "sm": "/images/products/altranix-nitinol-guidewire-sm.webp",
+        "lg": "/images/products/altranix-nitinol-guidewire-lg.webp",
+        "alt": "ALTRANIX 0.035 in flexible nitinol core guidewire coiled in dispenser hoop with J-tip distal end",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altranix-nitinol-guidewire-detail-sm.webp",
+        "lg": "/images/products/altranix-nitinol-guidewire-detail-lg.webp",
+        "alt": "Close-up of ALTRANIX Nitinol Guidewire J-tip distal configuration",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      }
+    ],
+    "specs": [
+      {
+        "label": "Core Material",
+        "value": "Nitinol core"
+      },
+      {
+        "label": "Construction",
+        "value": "Flexible wire construction"
+      },
+      {
+        "label": "Distal Tip",
+        "value": "J-tip (distal) configuration"
+      },
+      {
+        "label": "Diameter",
+        "value": "0.035 in"
+      },
+      {
+        "label": "Application",
+        "value": "Guidewire-assisted catheter placement"
+      },
+      {
+        "label": "Documentation",
+        "value": "Product specifications and regulatory documentation available on request"
+      }
+    ],
+    "variantColumns": [
+      {
+        "key": "configuration",
+        "label": "Configuration",
+        "type": "text"
+      },
+      {
+        "key": "diameter",
+        "label": "Diameter",
+        "type": "text"
+      },
+      {
+        "key": "tip",
+        "label": "Distal Tip",
+        "type": "text"
+      },
+      {
+        "key": "code",
+        "label": "Product Code",
+        "type": "text"
+      }
+    ],
+    "variants": [
+      {
+        "internalKey": "ngw-0035-jtip",
+        "code": "",
+        "enquiryLabel": "ALTRANIX® Nitinol Guidewire (0.035 in, J-tip distal)",
+        "lumen": "",
+        "type": "J-Tip",
+        "colorName": "",
+        "colorHex": "",
+        "attributes": {
+          "configuration": "Nitinol Core Guidewire",
+          "diameter": "0.035 in",
+          "tip": "J-tip (distal)",
+          "code": "Specifications on Request"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="titleNeedle">
+  <title id="titleNeedle">ALTRANIX Introducer Needle - Product Image Placeholder</title>
+  <defs>
+    <linearGradient id="bgNed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F9FF" />
+      <stop offset="100%" stop-color="#EAF2FF" />
+    </linearGradient>
+    <linearGradient id="strokeNed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1F5C" />
+      <stop offset="50%" stop-color="#0A3FA8" />
+      <stop offset="100%" stop-color="#00A8F0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgNed)" />
+  <rect x="28" y="28" width="544" height="544" rx="20" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="2" />
+  <rect x="180" y="64" width="240" height="32" rx="16" fill="#EDF4FF" stroke="#DCE6F5" />
+  <text x="300" y="85" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0A3FA8" letter-spacing="1">VASCULAR ACCESS</text>
+  <g stroke="url(#strokeNed)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="172" y="346" width="52" height="32" rx="6" transform="rotate(-35 198 362)" fill="#0A3FA8" fill-opacity="0.15" />
+    <line x1="216" y1="349" x2="424" y2="203" stroke-width="6" />
+    <path d="M424 203 L442 190" stroke-width="4" />
+  </g>
+  <text x="300" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0A1F5C">Introducer Needle Range</text>
+  <text x="300" y="496" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#5B6B8A">Product photo pending • 18 Clinical Configurations</text>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "brand": "ALTRANIX®",
+  "legalName": "ALTRANIX",
+  "tagline": "Healthcare Products for Better Patient Care",
+  "descriptor": "Pharmaceutical & Surgical Products",
+  "services": ["Sales", "Marketing", "Distribution", "Supply"],
+  "address": "3rd Floor, No.60, Cybele Green Layout, 4th Main, 2nd Cross, Maragondanahalli, Kithaganur, Bengaluru - 560036, Karnataka, India.",
+  "addressParts": {
+    "street": "3rd Floor, No.60, Cybele Green Layout, 4th Main, 2nd Cross",
+    "locality": "Maragondanahalli, Kithaganur",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "postalCode": "560036",
+    "country": "India"
+  },
+  "phone": "+91 70197 89062",
+  "whatsappNumber": "917019789062",
+  "emails": ["Altranixindia@gmail.com"],
+  "domain": "altranix.in",
+  "alternateDomains": ["altranixindia.com"],
+  "gstin": "29ACOFA3061B1ZL",
+  "mdLicenceNumber": "",
+  "businessHours": "",
+  "heroHeadline": "Dialysis & Renal Care. Vascular Access Solutions.",
+  "heroSubline": "A complete range of dialysis and vascular access products.",
+  "professionalNotice": "For use by qualified healthcare professionals only. Product details are for reference and are not medical advice."
+}

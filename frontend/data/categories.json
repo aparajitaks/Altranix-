@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cat-hemodialysis-catheters",
+    "slug": "hemodialysis-catheters",
+    "name": "Hemodialysis Catheters",
+    "shortDescription": "Short-term and tunnelled cuffed long-term Altracath™ catheters with complete insertion kits.",
+    "description": "Biocompatible polyurethane short-term multi-lumen hemodialysis catheters and tunnelled cuffed double-lumen long-term catheters designed for acute and chronic renal vascular access.",
+    "image": "/images/products/altracath-short-term-catheter-sm.webp",
+    "imageAlt": "Altracath triple-lumen hemodialysis catheter with colour-coded extension lines and rotating suture wing",
+    "iconName": "Activity",
+    "productLines": ["Altracath"]
+  },
+  {
+    "id": "cat-central-venous-catheters",
+    "slug": "central-venous-catheters",
+    "name": "Central Venous Catheters",
+    "shortDescription": "Polyurethane Altracath™ CVCs in single, double, and triple lumen configurations.",
+    "description": "Soft-tip polyurethane Central Venous Catheters with radiopaque fluoroscopy visibility, nitinol guidewire with advancer, and sterile complete placement kit.",
+    "image": "/images/products/altracath-cvc-kit-sm.webp",
+    "imageAlt": "Altracath Central Venous Catheter complete placement kit with nitinol guidewire, dilator, syringe, and scalpel",
+    "iconName": "GitBranch",
+    "productLines": ["Altracath"]
+  },
+  {
+    "id": "cat-av-fistula-needles",
+    "slug": "av-fistula-needles",
+    "name": "AV Fistula Needles",
+    "shortDescription": "AltraFlow™ arteriovenous fistula needles with back-eye cut and rotating or fixed wings.",
+    "description": "Sterile single-use AltraFlow™ AV fistula needles featuring back-eye cut for optimal blood flow, smooth atraumatic tips, and colour-coded gauges (15G, 16G, 17G).",
+    "image": "/images/products/altraflow-av-fistula-needle-sm.webp",
+    "imageAlt": "AltraFlow AV Fistula Needles with green rotating and fixed wings and back-eye cut detail",
+    "iconName": "Syringe",
+    "productLines": ["AltraFlow"]
+  },
+  {
+    "id": "cat-blood-tubing",
+    "slug": "blood-tubing",
+    "name": "Blood Tubing",
+    "shortDescription": "AltraFlow™ hemodialysis blood lines with colour-coded connectors and sampling ports.",
+    "description": "Medical-grade transparent PVC hemodialysis blood tubing sets compatible with most standard hemodialysis machines, available in Pre-Pump and Post-Pump configurations.",
+    "image": "/images/products/altraflow-blood-tubing-sm.webp",
+    "imageAlt": "AltraFlow coiled hemodialysis blood tubing set with colour-coded arterial and venous connectors",
+    "iconName": "Droplets",
+    "productLines": ["AltraFlow"]
+  },
+  {
+    "id": "cat-biopsy-solutions",
+    "slug": "biopsy-solutions",
+    "name": "Biopsy Solutions",
+    "shortDescription": "AltraCore™ spring-loaded, fully automatic disposable core biopsy guns (14G–20G).",
+    "description": "Single-use spring-loaded disposable core biopsy instruments with echogenic needle tip, centimetre markings, and 19 mm sample notch for solid organ biopsies.",
+    "image": "/images/products/altracore-biopsy-pack-sm.webp",
+    "imageAlt": "AltraCore Disposable Core Biopsy Gun, pre-loaded needle, and protective sheath",
+    "iconName": "Crosshair",
+    "productLines": ["AltraCore"]
+  },
+  {
+    "id": "cat-vascular-access-accessories",
+    "slug": "vascular-access-accessories",
+    "name": "Vascular Access Accessories",
+    "shortDescription": "Sterile percutaneous introducer needles and 0.035 in J-tip nitinol guidewires.",
+    "description": "Essential interventional vascular access accessories including stainless steel percutaneous introducer needles in 18 configurations and flexible J-tip nitinol guidewires.",
+    "image": "/images/products/introducer-needle-sm.webp",
+    "imageAlt": "ALTRANIX percutaneous introducer needles in Square, Round, and Y-shape hub configurations",
+    "iconName": "Layers",
+    "productLines": ["ALTRANIX"]
+  }
+]

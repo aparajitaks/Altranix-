@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="titleCvc">
+  <title id="titleCvc">Altracath Central Venous Catheter (CVC) - Product Image Placeholder</title>
+  <defs>
+    <linearGradient id="bgCvc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F9FF" />
+      <stop offset="100%" stop-color="#EAF2FF" />
+    </linearGradient>
+    <linearGradient id="strokeCvc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1F5C" />
+      <stop offset="50%" stop-color="#0A3FA8" />
+      <stop offset="100%" stop-color="#00A8F0" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgCvc)" />
+  <rect x="28" y="28" width="544" height="544" rx="20" fill="#FFFFFF" stroke="#DCE6F5" stroke-width="2" />
+  <rect x="190" y="64" width="220" height="32" rx="16" fill="#EDF4FF" stroke="#DCE6F5" />
+  <text x="300" y="85" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#0A3FA8" letter-spacing="1">ALTRACATH&#8482; CVC KIT</text>
+  <g stroke="url(#strokeCvc)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M245 148 C242 185, 275 210, 286 226" />
+    <line x1="300" y1="142" x2="300" y2="226" />
+    <path d="M355 148 C358 185, 325 210, 314 226" />
+    <polygon points="274,226 326,226 314,274 286,274" fill="#0A3FA8" fill-opacity="0.12" />
+    <line x1="300" y1="274" x2="300" y2="404" stroke-width="9" />
+    <path d="M295 404 L300 422 L305 404" fill="#00A8F0" />
+  </g>
+  <text x="300" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#0A1F5C">Central Venous Catheter (CVC)</text>
+  <text x="300" y="496" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#5B6B8A">Product photo pending • Single, Double &amp; Triple Lumen</text>
+</svg>

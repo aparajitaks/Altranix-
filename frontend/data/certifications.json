@@ -1,0 +1,47 @@
+[
+  {
+    "id": "cert-ce",
+    "name": "CE",
+    "subtitle": "European Conformity",
+    "description": "Medical device conformity marking as displayed across the ALTRANIX® product catalogue.",
+    "badgeText": "CE",
+    "image": "/images/certificates/ce.webp",
+    "imageAlt": "ALTRANIX CE Certificate of Compliance document scan"
+  },
+  {
+    "id": "cert-iso-13485",
+    "name": "ISO 13485:2016",
+    "subtitle": "Medical Devices QMS",
+    "description": "Quality Management System standard for medical devices regulatory compliance and consistency.",
+    "badgeText": "ISO 13485:2016",
+    "image": "/images/certificates/iso-13485.webp",
+    "imageAlt": "ALTRANIX ISO 13485:2016 Medical Devices Quality Management System Registration Certificate"
+  },
+  {
+    "id": "cert-iso-9001",
+    "name": "ISO 9001:2015",
+    "subtitle": "QMS",
+    "description": "International Quality Management System standard supporting distribution, supply, and customer operations.",
+    "badgeText": "ISO 9001:2015",
+    "image": "/images/certificates/iso-9001.webp",
+    "imageAlt": "ALTRANIX ISO 9001:2015 Quality Management System Certificate of Registration"
+  },
+  {
+    "id": "cert-gmp",
+    "name": "GMP Certified",
+    "subtitle": "Good Manufacturing Practice",
+    "description": "Good Manufacturing Practice certification verifying sterile production and quality assurance controls.",
+    "badgeText": "GMP Certified",
+    "image": "/images/certificates/gmp.webp",
+    "imageAlt": "ALTRANIX Good Manufacturing Practice (GMP) System Registration Certificate"
+  },
+  {
+    "id": "cert-md-42",
+    "name": "MD Licence",
+    "subtitle": "Form MD-42",
+    "description": "Medical Device Licence (Form MD-42) regulatory authorization for medical device distribution.",
+    "badgeText": "MD Licence (Form MD-42)",
+    "image": "/images/certificates/md-42.svg",
+    "imageAlt": "MD Licence Form MD-42 regulatory document placeholder"
+  }
+]
