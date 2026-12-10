@@ -123,7 +123,7 @@ export default function HomePage() {
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-blue-100 sm:text-sm">
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-brand-300" aria-hidden="true" />
-                <span>Altracath™ Catheters</span>
+                <span>AltraCath™ Catheters</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <CheckCircle2 className="h-4 w-4 text-brand-300" aria-hidden="true" />
@@ -144,8 +144,8 @@ export default function HomePage() {
                   className="group col-span-2 flex items-center gap-4 rounded-xl border border-surface-border bg-surface-bg/50 p-3 transition-colors hover:border-brand-500"
                 >
                   <Image
-                    src="/images/products/altracath-short-term-catheter-sm.webp"
-                    alt="Altracath 12 Fr 13.5 cm triple-lumen hemodialysis catheter"
+                    src="/images/products/altracath-cm-marked-sm.webp"
+                    alt="Altracath centimetre-marked double-lumen hemodialysis catheter with red arterial and blue venous hubs"
                     width={180}
                     height={180}
                     priority
@@ -153,7 +153,7 @@ export default function HomePage() {
                   />
                   <div className="min-w-0">
                     <span className="text-xs font-bold uppercase tracking-wider text-brand-600">
-                      Altracath™
+                      AltraCath™
                     </span>
                     <p className="font-heading text-base font-bold text-navy-900 group-hover:text-brand-600">
                       Short-Term Hemodialysis Catheter
@@ -231,7 +231,7 @@ export default function HomePage() {
             </h2>
           </div>
           <Link
-            href="/all-categories"
+            href="/products#product-categories"
             className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-navy-900"
           >
             <span>View All Categories</span>
@@ -306,7 +306,7 @@ export default function HomePage() {
                 Complete Hemodialysis Access &amp; Circuit Line
               </h2>
               <p className="mt-2.5 text-sm leading-relaxed text-blue-100">
-                Short-term &amp; tunnelled cuffed Altracath™ catheters, AltraFlow™ AV
+                Short-term &amp; tunnelled cuffed AltraCath™ catheters, AltraFlow™ AV
                 fistula needles with back-eye cut, and Pre-Pump / Post-Pump blood tubing
                 sets.
               </p>

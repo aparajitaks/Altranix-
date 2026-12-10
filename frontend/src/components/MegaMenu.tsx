@@ -4,7 +4,14 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight, Layers } from "lucide-react";
 import type { Category } from "@/lib/schemas";
+import { getProductBrandName } from "@/lib/product-display";
 import { ProductImage } from "./ProductImage";
+
+const PRODUCT_BRANDS = [
+  { label: "AltraCath", line: "Altracath" },
+  { label: "AltraFlow", line: "AltraFlow" },
+  { label: "AltraCore", line: "AltraCore" },
+];
 
 interface MegaMenuProps {
   categories: Category[];
@@ -18,17 +25,17 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
   return (
     <div
       role="region"
-      aria-label="Product categories mega menu"
+      aria-label="Products menu"
       className="absolute left-0 right-0 top-full z-40 border-b border-t border-surface-border bg-white shadow-card-hover"
     >
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-6 py-7 lg:grid-cols-12">
         <div className="lg:col-span-9">
           <div className="mb-3 flex items-center justify-between">
             <h3 className="font-heading text-xs font-bold uppercase tracking-wider text-ink-muted">
-              Device Categories
+              Browse by Category
             </h3>
             <Link
-              href="/all-categories"
+              href="/products#product-categories"
               onClick={onClose}
               className="inline-flex items-center gap-1 text-xs font-semibold text-brand-600 hover:text-navy-900"
             >
@@ -56,7 +63,7 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
                     {cat.name}
                   </p>
                   <p className="truncate text-xs text-ink-muted">
-                    {cat.productLines.join(", ")}
+                    {cat.productLines.map(getProductBrandName).join(", ")}
                   </p>
                 </div>
               </Link>
@@ -73,14 +80,14 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
               </span>
             </div>
             <ul className="space-y-1.5">
-              {["Altracath", "AltraFlow", "AltraCore"].map((line) => (
+              {PRODUCT_BRANDS.map(({ label, line }) => (
                 <li key={line}>
                   <Link
                     href={`/products?line=${encodeURIComponent(line)}`}
                     onClick={onClose}
                     className="flex min-h-[38px] items-center justify-between rounded-lg px-2.5 py-1.5 text-sm font-semibold text-navy-900 transition-colors hover:bg-white hover:text-brand-600"
                   >
-                    <span>{line}™</span>
+                    <span>{label}™</span>
                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </Link>
                 </li>
@@ -88,9 +95,16 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
             </ul>
           </div>
           <Link
-            href="/enquiry"
+            href="/products"
             onClick={onClose}
             className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-card bg-brand-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-navy-900"
+          >
+            All Products
+          </Link>
+          <Link
+            href="/enquiry"
+            onClick={onClose}
+            className="mt-2 inline-flex min-h-[44px] items-center justify-center rounded-card border border-surface-border bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition-colors hover:border-brand-500"
           >
             Request Institutional Quote
           </Link>

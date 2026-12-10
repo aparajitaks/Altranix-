@@ -3,23 +3,27 @@
     "id": "cat-hemodialysis-catheters",
     "slug": "hemodialysis-catheters",
     "name": "Hemodialysis Catheters",
-    "shortDescription": "Short-term and tunnelled cuffed long-term Altracath™ catheters with complete insertion kits.",
+    "shortDescription": "Short-term and tunnelled cuffed long-term AltraCath™ catheters with complete insertion kits.",
     "description": "Biocompatible polyurethane short-term multi-lumen hemodialysis catheters and tunnelled cuffed double-lumen long-term catheters designed for acute and chronic renal vascular access.",
-    "image": "/images/products/altracath-short-term-catheter-sm.webp",
-    "imageAlt": "Altracath triple-lumen hemodialysis catheter with colour-coded extension lines and rotating suture wing",
+    "image": "/images/products/altracath-cm-marked-sm.webp",
+    "imageAlt": "AltraCath centimetre-marked double-lumen haemodialysis catheter with fixation wings, red arterial and blue venous hubs, and guidewire port",
     "iconName": "Activity",
-    "productLines": ["Altracath"]
+    "productLines": [
+      "Altracath"
+    ]
   },
   {
     "id": "cat-central-venous-catheters",
     "slug": "central-venous-catheters",
     "name": "Central Venous Catheters",
-    "shortDescription": "Polyurethane Altracath™ CVCs in single, double, and triple lumen configurations.",
+    "shortDescription": "Polyurethane AltraCath™ CVCs in single, double, and triple lumen configurations.",
     "description": "Soft-tip polyurethane Central Venous Catheters with radiopaque fluoroscopy visibility, nitinol guidewire with advancer, and sterile complete placement kit.",
     "image": "/images/products/altracath-cvc-kit-sm.webp",
-    "imageAlt": "Altracath Central Venous Catheter complete placement kit with nitinol guidewire, dilator, syringe, and scalpel",
+    "imageAlt": "AltraCath Central Venous Catheter complete placement kit with nitinol guidewire, dilator, syringe, and scalpel",
     "iconName": "GitBranch",
-    "productLines": ["Altracath"]
+    "productLines": [
+      "Altracath"
+    ]
   },
   {
     "id": "cat-av-fistula-needles",
@@ -30,7 +34,9 @@
     "image": "/images/products/altraflow-av-fistula-needle-sm.webp",
     "imageAlt": "AltraFlow AV Fistula Needles with green rotating and fixed wings and back-eye cut detail",
     "iconName": "Syringe",
-    "productLines": ["AltraFlow"]
+    "productLines": [
+      "AltraFlow"
+    ]
   },
   {
     "id": "cat-blood-tubing",
@@ -41,7 +47,9 @@
     "image": "/images/products/altraflow-blood-tubing-sm.webp",
     "imageAlt": "AltraFlow coiled hemodialysis blood tubing set with colour-coded arterial and venous connectors",
     "iconName": "Droplets",
-    "productLines": ["AltraFlow"]
+    "productLines": [
+      "AltraFlow"
+    ]
   },
   {
     "id": "cat-biopsy-solutions",
@@ -52,7 +60,9 @@
     "image": "/images/products/altracore-biopsy-pack-sm.webp",
     "imageAlt": "AltraCore Disposable Core Biopsy Gun, pre-loaded needle, and protective sheath",
     "iconName": "Crosshair",
-    "productLines": ["AltraCore"]
+    "productLines": [
+      "AltraCore"
+    ]
   },
   {
     "id": "cat-vascular-access-accessories",
@@ -63,6 +73,8 @@
     "image": "/images/products/introducer-needle-sm.webp",
     "imageAlt": "ALTRANIX percutaneous introducer needles in Square, Round, and Y-shape hub configurations",
     "iconName": "Layers",
-    "productLines": ["ALTRANIX"]
+    "productLines": [
+      "ALTRANIX"
+    ]
   }
 ]

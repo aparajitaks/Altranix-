@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ClipboardList, Minus, Plus, Trash2, ArrowRight } from "lucide-react";
 import { useEnquiry } from "@/context/EnquiryContext";
+import { getProductBrandName, getProductTitleWithoutBrand } from "@/lib/product-display";
 import { EnquiryForm } from "./EnquiryForm";
 
 export function EnquiryWorkspace({ whatsappNumber }: { whatsappNumber: string }) {
@@ -65,13 +66,13 @@ export function EnquiryWorkspace({ whatsappNumber }: { whatsappNumber: string })
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <span className="text-xs font-bold text-brand-600">
-                        {item.productLine}
+                        {getProductBrandName(item.productLine)}
                       </span>
                       <Link
                         href={`/products/${item.productSlug}`}
                         className="block font-heading text-sm font-bold text-navy-900 hover:text-brand-600"
                       >
-                        {item.productName}
+                        {getProductTitleWithoutBrand(item.productName, item.productLine)}
                       </Link>
                       <p className="mt-0.5 text-xs text-ink-muted">{item.variantLabel}</p>
                     </div>

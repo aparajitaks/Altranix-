@@ -121,7 +121,7 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
                 aria-expanded={megaOpen}
                 className="inline-flex min-h-[44px] items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"
               >
-                <span>Categories</span>
+                <span>Products</span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform ${
                     megaOpen ? "rotate-180" : ""
@@ -130,12 +130,6 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
                 />
               </button>
             </div>
-            <Link
-              href="/products"
-              className="inline-flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"
-            >
-              Products
-            </Link>
             <Link
               href="/quality"
               className="inline-flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"

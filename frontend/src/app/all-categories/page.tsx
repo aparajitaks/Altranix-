@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ProductImage } from "@/components/ProductImage";
 import { CTABanner } from "@/components/CTABanner";
 import { JsonLd } from "@/components/JsonLd";
+import { getProductBrandName } from "@/lib/product-display";
 
 const company = getCompany();
 const siteUrl = getSiteUrl();
@@ -79,7 +80,7 @@ export default function AllCategoriesPage() {
                 <div className="flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-surface-bg px-2.5 py-0.5 text-xs font-bold text-brand-600">
-                      {cat.productLines.join(" • ")}
+                      {cat.productLines.map(getProductBrandName).join(" • ")}
                     </span>
                     <span className="text-xs font-medium text-ink-muted">
                       {catProducts.length}{" "}

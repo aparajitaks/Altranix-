@@ -7,6 +7,12 @@ import type { Category, CompanyInfo } from "@/lib/schemas";
 import type { SearchableEntry } from "@/lib/data";
 import { SearchBar } from "./SearchBar";
 
+const PRODUCT_BRANDS = [
+  { label: "AltraCath", line: "Altracath" },
+  { label: "AltraFlow", line: "AltraFlow" },
+  { label: "AltraCore", line: "AltraCore" },
+];
+
 interface MobileMenuProps {
   isOpen: boolean;
   onClose: () => void;
@@ -26,7 +32,7 @@ export function MobileMenu({
 }: MobileMenuProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
-  const [catsOpen, setCatsOpen] = useState(true);
+  const [productsOpen, setProductsOpen] = useState(true);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -117,31 +123,34 @@ export function MobileMenu({
               </Link>
             </li>
             <li>
-              <Link
-                href="/products"
-                onClick={onClose}
-                className="flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
-              >
-                All Products
-              </Link>
-            </li>
-            <li>
               <button
                 type="button"
-                onClick={() => setCatsOpen((v) => !v)}
-                aria-expanded={catsOpen}
+                onClick={() => setProductsOpen((v) => !v)}
+                aria-expanded={productsOpen}
                 className="flex min-h-[44px] w-full items-center justify-between rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
               >
-                <span>Categories</span>
+                <span>Products</span>
                 <ChevronDown
                   className={`h-4 w-4 transition-transform ${
-                    catsOpen ? "rotate-180" : ""
+                    productsOpen ? "rotate-180" : ""
                   }`}
                   aria-hidden="true"
                 />
               </button>
-              {catsOpen && (
+              {productsOpen && (
                 <ul className="mt-1 space-y-1 border-l-2 border-surface-border pl-3">
+                  <li>
+                    <Link
+                      href="/products"
+                      onClick={onClose}
+                      className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-semibold text-brand-600 hover:bg-surface-bg"
+                    >
+                      All Products
+                    </Link>
+                  </li>
+                  <li className="px-3 pb-1 pt-3 text-[10px] font-bold uppercase tracking-wider text-ink-muted">
+                    Browse by Category
+                  </li>
                   {categories.map((cat) => (
                     <li key={cat.id}>
                       <Link
@@ -155,13 +164,27 @@ export function MobileMenu({
                   ))}
                   <li>
                     <Link
-                      href="/all-categories"
+                      href="/products#product-categories"
                       onClick={onClose}
                       className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-semibold text-brand-600 hover:bg-surface-bg"
                     >
                       View All Categories &rarr;
                     </Link>
                   </li>
+                  <li className="px-3 pb-1 pt-3 text-[10px] font-bold uppercase tracking-wider text-ink-muted">
+                    Browse by Brand
+                  </li>
+                  {PRODUCT_BRANDS.map(({ label, line }) => (
+                    <li key={line}>
+                      <Link
+                        href={`/products?line=${encodeURIComponent(line)}`}
+                        onClick={onClose}
+                        className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-bold text-navy-900 hover:bg-surface-bg hover:text-brand-600"
+                      >
+                        {label}™
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               )}
             </li>

@@ -4,7 +4,7 @@ import { ArrowRight, Layers, Activity, Crosshair } from "lucide-react";
 
 const PRODUCT_LINES = [
   {
-    name: "Altracath™",
+    name: "AltraCath™",
     slug: "Altracath",
     focus: "Hemodialysis & Central Venous Catheters",
     summary:

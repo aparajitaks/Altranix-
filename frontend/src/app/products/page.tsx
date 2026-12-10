@@ -1,8 +1,15 @@
 import React, { Suspense } from "react";
 import type { Metadata } from "next";
-import { getCategories, getCompany, getProducts, getSiteUrl } from "@/lib/data";
+import {
+  getCategories,
+  getCategoryProductCounts,
+  getCompany,
+  getProducts,
+  getSiteUrl,
+} from "@/lib/data";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CatalogueBrowser } from "@/components/CatalogueBrowser";
+import { CategoryTile } from "@/components/CategoryTile";
 import { CatalogueSkeletonGrid } from "@/components/Skeleton";
 import { JsonLd } from "@/components/JsonLd";
 import { CTABanner } from "@/components/CTABanner";
@@ -27,6 +34,7 @@ export const metadata: Metadata = {
 export default function ProductsPage() {
   const products = getProducts();
   const categories = getCategories();
+  const categoryCounts = getCategoryProductCounts();
 
   const breadcrumbLd = {
     "@context": "https://schema.org",
@@ -60,6 +68,37 @@ export default function ProductsPage() {
           exact codes to your B2B quote enquiry.
         </p>
       </div>
+
+      <section
+        id="product-categories"
+        aria-labelledby="product-categories-heading"
+        className="mb-10 scroll-mt-28"
+      >
+        <div className="mb-5">
+          <p className="text-xs font-bold uppercase tracking-wider text-brand-600">
+            Browse the Portfolio
+          </p>
+          <h2
+            id="product-categories-heading"
+            className="mt-1 font-heading text-xl font-bold text-navy-900 sm:text-2xl"
+          >
+            Products by Category
+          </h2>
+          <p className="mt-1.5 max-w-3xl text-sm leading-relaxed text-ink-muted">
+            Browse the full range by clinical product category, then select a device for
+            its specifications and available configurations.
+          </p>
+        </div>
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-3">
+          {categories.map((category) => (
+            <CategoryTile
+              key={category.id}
+              category={category}
+              productCount={categoryCounts.get(category.slug) ?? 0}
+            />
+          ))}
+        </div>
+      </section>
 
       <Suspense fallback={<CatalogueSkeletonGrid count={6} />}>
         <CatalogueBrowser products={products} categories={categories} />

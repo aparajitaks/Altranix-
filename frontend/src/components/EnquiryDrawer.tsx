@@ -4,6 +4,7 @@ import React, { useEffect, useRef } from "react";
 import Link from "next/link";
 import { ArrowRight, ClipboardList, Minus, Plus, Trash2, X } from "lucide-react";
 import { useEnquiry } from "@/context/EnquiryContext";
+import { getProductBrandName, getProductTitleWithoutBrand } from "@/lib/product-display";
 
 export function EnquiryDrawer() {
   const {
@@ -124,14 +125,14 @@ export function EnquiryDrawer() {
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <span className="text-xs font-bold text-brand-600">
-                        {item.productLine}
+                        {getProductBrandName(item.productLine)}
                       </span>
                       <Link
                         href={`/products/${item.productSlug}`}
                         onClick={() => setDrawerOpen(false)}
                         className="block truncate font-heading text-sm font-bold text-navy-900 hover:text-brand-600"
                       >
-                        {item.productName}
+                        {getProductTitleWithoutBrand(item.productName, item.productLine)}
                       </Link>
                       <p className="mt-0.5 text-xs text-ink-muted">{item.variantLabel}</p>
                     </div>

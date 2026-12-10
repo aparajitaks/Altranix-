@@ -8,18 +8,18 @@
     "categorySlug": "hemodialysis-catheters",
     "featured": true,
     "shortDescription": "Biocompatible polyurethane multi-lumen catheter with infinity transition soft tip and complete insertion kit.",
-    "overview": "Altracath™ Short-Term Hemodialysis Catheter is engineered in biocompatible polyurethane with an infinity transition soft atraumatic tip, rotating suture wing, and radiopaque shaft across single, double, and triple lumen configurations.",
+    "overview": "ALTRACATH™ Hemodialysis Catheter is a high-performance, biocompatible polyurethane catheter designed for short-term and long-term hemodialysis. It features a soft atraumatic radiopaque tip, side holes for optimal flow, centimetre (cm) depth markings, fixation wings, colour-coded arterial and venous hubs, and a complete sterile insertion kit.",
     "features": [
-      "Soft atraumatic tip",
-      "High flow rate",
-      "Kink resistant",
-      "Radiopaque",
-      "Long-term / short-term access",
-      "Infinity transition soft tip",
-      "Biocompatible polyurethane",
-      "Rotating suture wing",
-      "Multi-lumen (single, double, triple) in curved and straight designs",
-      "Variety of extension tube configurations"
+      "Infinity transition soft atraumatic radiopaque tip (reduces vessel trauma)",
+      "Side holes for optimal flow and high flow rate",
+      "Centimetre (cm) depth markings along the catheter shaft for accurate placement",
+      "Kink-resistant biocompatible polyurethane construction",
+      "Rotating suture wing / catheter connector hub with fixation wings",
+      "Colour-coded arterial (red) and venous (blue) hubs with flow-control clamps",
+      "Guidewire / injection port for guidewire insertion and flushing",
+      "Multi-lumen (single, double, triple) in curved, pre-curved, and straight designs",
+      "Variety of extension tube configurations",
+      "Designed for short-term and long-term hemodialysis access"
     ],
     "indications": [
       "Hemodialysis access (short/long-term)",
@@ -58,9 +58,17 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altracath-short-term-catheter-sm.webp",
-        "lg": "/images/products/altracath-short-term-catheter-lg.webp",
-        "alt": "Altracath 12 Fr 13.5 cm triple-lumen hemodialysis catheter with rotating suture wing and colour-coded clamps",
+        "sm": "/images/products/altracath-cm-marked-sm.webp",
+        "lg": "/images/products/altracath-cm-marked-lg.webp",
+        "alt": "ALTRACATH double-lumen hemodialysis catheter with centimetre markings, fixation wings, red arterial hub, blue venous hub, and guidewire port",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-12fr-angled-sm.webp",
+        "lg": "/images/products/altracath-12fr-angled-lg.webp",
+        "alt": "Altracath 12 Fr 13.5 cm hemodialysis catheter with red arterial and blue venous hubs, guidewire port, depth markings, and atraumatic tip",
         "width": 1200,
         "height": 1200,
         "isPlaceholder": false
@@ -68,9 +76,25 @@
       {
         "sm": "/images/products/altracath-insertion-kit-sm.webp",
         "lg": "/images/products/altracath-insertion-kit-lg.webp",
-        "alt": "Complete hemodialysis catheter insertion kit with drape, scalpel, syringe, introducer needles, dilator, catheter, and guidewire",
+        "alt": "Complete Altracath hemodialysis catheter insertion kit containing drape, scalpel, syringe, introducer needles, dilator, catheter, and guidewire",
         "width": 1200,
-        "height": 894,
+        "height": 617,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-anatomy-diagram-sm.webp",
+        "lg": "/images/products/altracath-anatomy-diagram-lg.webp",
+        "alt": "ALTRACATH Haemodialysis Catheter anatomical diagram showing extension tubes, guidewire port, hubs, length markings, and key specifications",
+        "width": 1200,
+        "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-short-term-catheter-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-lg.webp",
+        "alt": "Altracath double-lumen hemodialysis catheter with red arterial and blue venous hubs, a guidewire port, centimetre markings, and fixation wing",
+        "width": 1200,
+        "height": 1200,
         "isPlaceholder": false
       }
     ],
@@ -81,11 +105,19 @@
       },
       {
         "label": "Material",
-        "value": "Biocompatible polyurethane"
+        "value": "Biocompatible, kink-resistant polyurethane"
       },
       {
-        "label": "Tip Design",
-        "value": "Infinity transition soft atraumatic tip"
+        "label": "Tip & Flow Design",
+        "value": "Infinity transition soft atraumatic radiopaque tip with side holes"
+      },
+      {
+        "label": "Shaft Markings",
+        "value": "Centimetre (cm) graduated length markings"
+      },
+      {
+        "label": "Hub & Extension Lines",
+        "value": "Fixation wings; colour-coded arterial (red) & venous (blue) hubs; guidewire / injection port; flow-control clamps"
       },
       {
         "label": "Lumen Configurations",
@@ -100,8 +132,20 @@
         "value": "7.0 Fr, 8.0 Fr, 8.5 Fr, 10 Fr, 11 Fr, 11.5 Fr, 12 Fr"
       },
       {
+        "label": "Double-Lumen HDC Reference Sizes",
+        "value": "12 Fr / 14.5 Fr"
+      },
+      {
+        "label": "Double-Lumen HDC Reference Lengths",
+        "value": "13.5 cm / 19 cm / 23 cm"
+      },
+      {
         "label": "Lengths",
-        "value": "9 cm to 20 cm"
+        "value": "9 cm to 20 cm in the size matrix"
+      },
+      {
+        "label": "Priming Volume (Double-Lumen HDC Reference)",
+        "value": "12 Fr: ~1.3 cc / lumen; 14.5 Fr: ~1.6 cc / lumen"
       },
       {
         "label": "Product Code Format",
@@ -2339,13 +2383,14 @@
     "categorySlug": "hemodialysis-catheters",
     "featured": true,
     "shortDescription": "14.5 Fr tunnelled, cuffed double-lumen catheter with Dacron cuff and soft rounded tip with side holes.",
-    "overview": "Altracath™ Long-Term Hemodialysis Catheter features a tunnelled and cuffed double-lumen architecture with a Dacron cuff for secure fixation, non-thrombogenic kink-resistant biocompatible construction, and soft rounded tip with side holes.",
+    "overview": "ALTRACATH™ Long-Term Hemodialysis Catheter is a tunneled, cuffed, double lumen catheter designed for reliable and prolonged vascular access for chronic hemodialysis. It provides high flow performance, patient comfort, and long-term patency.",
     "features": [
-      "Tunnelled and cuffed design",
-      "Dacron cuff for secure fixation",
-      "Soft rounded tip with side holes",
+      "Tunneled and cuffed design for long-term, stable vascular access",
+      "Dacron cuff for secure fixation (reduces risk of infection)",
+      "Soft rounded atraumatic tip with side holes for optimal flow",
       "Radiopaque, non-thrombogenic, kink-resistant biocompatible material",
-      "High flow performance"
+      "High flow double lumen (1.6 cc arterial / 1.6 cc venous priming volume)",
+      "Suitable for chronic hemodialysis patients and prolonged vascular access"
     ],
     "indications": [
       "Long-term hemodialysis access",
@@ -2354,11 +2399,19 @@
       "Patients requiring prolonged vascular access"
     ],
     "clinicalClaims": [],
-    "kitContents": [],
+    "kitContents": [
+      "Tunnelled cuffed catheter",
+      "Tunneler",
+      "Dilators",
+      "Introducer needles",
+      "Guidewire",
+      "Syringes",
+      "Dressing & drape"
+    ],
     "packContents": [],
     "storageInfo": "",
-    "sterilization": "",
-    "packaging": "",
+    "sterilization": "Sterile, single-use",
+    "packaging": "Complete insertion kit",
     "codeFormat": "ALHDC + 145 (Fr) + cuff-to-tip length",
     "masterConfirmNote": "",
     "tags": [
@@ -2532,7 +2585,7 @@
     "categorySlug": "central-venous-catheters",
     "featured": true,
     "shortDescription": "Polyurethane soft-tip CVC in 8.5, 11.5 & 12 Fr with nitinol guidewire and full placement kit.",
-    "overview": "Altracath™ Central Venous Catheter is manufactured from biocompatible polyurethane with a soft tip and radiopaque line for fluoroscopy visibility, supplied as an EO-sterile, non-pyrogenic kit in single, double, and triple lumen configurations.",
+    "overview": "ALTRACATH™ Central Venous Catheter (CVC) is designed for precision, efficient and reliable central venous access, ensuring optimal patient care and clinical performance. Constructed from biocompatible polyurethane with a soft tip and radiopaque line for fluoroscopy visualization.",
     "features": [
       "Polyurethane material with soft tip",
       "Sizes: 8.5 Fr, 11.5 Fr, 12 Fr",
@@ -2840,10 +2893,15 @@
       "Colour-coded for size identification",
       "Sterile single-use (EO)"
     ],
-    "indications": ["Arteriovenous (AV) vascular access for hemodialysis"],
+    "indications": [
+      "Arteriovenous (AV) vascular access for hemodialysis"
+    ],
     "clinicalClaims": [],
     "kitContents": [],
-    "packContents": ["Individual sterile pack", "Box quantity: 50 pieces"],
+    "packContents": [
+      "Individual sterile pack",
+      "Box quantity: 50 pieces"
+    ],
     "storageInfo": "",
     "sterilization": "Ethylene Oxide (EO), single use only",
     "packaging": "Individual sterile pack; 50 pieces per box",
@@ -3061,7 +3119,9 @@
       "Compatible with most standard hemodialysis machines",
       "DEHP-free and latex-free options available"
     ],
-    "indications": ["Extracorporeal hemodialysis blood line circuit"],
+    "indications": [
+      "Extracorporeal hemodialysis blood line circuit"
+    ],
     "clinicalClaims": [],
     "kitContents": [],
     "packContents": [],
@@ -3246,17 +3306,17 @@
     "categorySlug": "biopsy-solutions",
     "featured": true,
     "shortDescription": "Single-use, spring-loaded, fully automatic core biopsy gun with echogenic tip and 19 mm sample notch.",
-    "overview": "AltraCore™ Disposable Core Biopsy Gun is a single-use, spring-loaded, fully automatic core biopsy instrument equipped with an echogenic centimetre-marked needle, 19 mm sample notch, and dual 10 mm / 20 mm throw lengths.",
+    "overview": "A single-use, spring-loaded, fully automatic disposable core biopsy device designed for safe, accurate and consistent core tissue sampling with minimal patient discomfort.",
     "features": [
-      "Single-use, spring-loaded, fully automatic",
-      "Echogenic needle tip",
-      "Centimetre-marked needle",
-      "19 mm sample notch",
-      "Ergonomic design",
-      "ETO sterile",
-      "Throw length: 10 mm / 20 mm",
-      "Gauges: 14, 16, 18, 20",
-      "Working length: 10 to 20 cm"
+      "Fully automatic, spring-loaded single-use operation",
+      "Echogenic needle tip for accurate placement under ultrasound guidance",
+      "Centimetre-marked needle for accurate depth placement",
+      "19 mm sample notch for sufficient tissue core collection",
+      "Throw length (sampling length): 10 mm / 20 mm (options)",
+      "Tissue core length: ~ 10 mm / ~ 20 mm",
+      "Lightweight, ergonomic design",
+      "ETO sterilized, single use only",
+      "Gauges: 14G, 16G, 18G, 20G; working length: 10 to 20 cm"
     ],
     "indications": [
       "Liver biopsies",
@@ -3269,10 +3329,10 @@
     "clinicalClaims": [],
     "kitContents": [],
     "packContents": [
-      "1 biopsy gun",
-      "1 pre-loaded biopsy needle",
-      "1 protective sheath",
-      "1 IFU"
+      "Biopsy Gun – 1 No.",
+      "Biopsy Needle (Pre-loaded) – 1 No.",
+      "Protective Sheath – 1 No.",
+      "Instructions for Use (IFU) – 1 No."
     ],
     "storageInfo": "",
     "sterilization": "ETO sterile, single use",
@@ -3315,24 +3375,28 @@
         "value": "AltraCore™"
       },
       {
-        "label": "Mechanism",
-        "value": "Spring-loaded, fully automatic, single-use"
+        "label": "Type",
+        "value": "Fully Automatic (Spring Loaded), single use only"
       },
       {
-        "label": "Throw Length",
-        "value": "10 mm / 20 mm"
+        "label": "Throw Length (Sampling Length)",
+        "value": "10 mm / 20 mm (Options)"
+      },
+      {
+        "label": "Tissue Core Length",
+        "value": "~ 10 mm / ~ 20 mm"
       },
       {
         "label": "Sample Notch",
         "value": "19 mm"
       },
       {
-        "label": "Available Gauges",
+        "label": "Needle Gauge",
         "value": "14G, 16G, 18G, 20G"
       },
       {
-        "label": "Working Lengths",
-        "value": "10 cm, 16 cm, 20 cm"
+        "label": "Working Length",
+        "value": "10 – 20 cm (Options: 10, 16, 20 cm)"
       },
       {
         "label": "Needle Markings",
@@ -3340,7 +3404,7 @@
       },
       {
         "label": "Sterilization",
-        "value": "ETO sterile"
+        "value": "ETO Sterile"
       }
     ],
     "variantColumns": [
@@ -3595,6 +3659,14 @@
         "alt": "ALTRANIX percutaneous introducer needles showing Square hub, Round hub, Y-shape hub, and kink-resistant stainless steel cannulas",
         "width": 1200,
         "height": 1200,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/introducer-needle-details-sm.webp",
+        "lg": "/images/products/introducer-needle-details-lg.webp",
+        "alt": "Hub configurations (Square Hub, Round Hub, Y Shape Hub) and needle tip types (Bevel Tip Standard, Blunt Tip Atraumatic)",
+        "width": 1200,
+        "height": 780,
         "isPlaceholder": false
       }
     ],
@@ -3992,7 +4064,7 @@
     "categorySlug": "vascular-access-accessories",
     "featured": false,
     "shortDescription": "Flexible 0.035 in nitinol core guidewire with J-tip distal configuration for catheter placement.",
-    "overview": "ALTRANIX® Nitinol Guidewire features a flexible nitinol core wire construction with a J-tip distal configuration designed for guidewire-assisted catheter placement. Product specifications and regulatory documentation available on request.",
+    "overview": "A flexible nitinol guidewire designed to assist catheter placement during vascular access procedures. Refer to product label and approved IFU for complete specifications. Product specifications and regulatory documentation available on request.",
     "features": [
       "Nitinol core",
       "Flexible wire construction",
@@ -4001,7 +4073,9 @@
       "Diameter: 0.035 in",
       "Product specifications and regulatory documentation available on request"
     ],
-    "indications": ["Guidewire-assisted catheter placement"],
+    "indications": [
+      "Assists placement of compatible vascular access catheters"
+    ],
     "clinicalClaims": [],
     "kitContents": [],
     "packContents": [],

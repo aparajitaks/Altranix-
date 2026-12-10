@@ -4,6 +4,7 @@ import React, { useEffect, useId, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Search, X, ArrowUpRight } from "lucide-react";
 import type { SearchableEntry } from "@/lib/data";
+import { getProductBrandName, getProductTitleWithoutBrand } from "@/lib/product-display";
 import { ProductImage } from "./ProductImage";
 
 interface SearchBarProps {
@@ -205,10 +206,14 @@ export function SearchBar({ entries, className = "", onNavigate }: SearchBarProp
                       />
                       <div className="min-w-0 flex-1">
                         <p className="truncate font-heading text-sm font-bold text-navy-900">
-                          {entry.productName}
+                          {getProductTitleWithoutBrand(
+                            entry.productName,
+                            entry.productLine
+                          )}
                         </p>
                         <p className="truncate text-xs text-ink-muted">
-                          {entry.productLine} &bull; {entry.categoryName}
+                          {getProductBrandName(entry.productLine)} &bull;{" "}
+                          {entry.categoryName}
                           {matchingCode ? ` • Code: ${matchingCode}` : ""}
                         </p>
                       </div>

@@ -13,6 +13,7 @@ import { CatalogueBrowser } from "@/components/CatalogueBrowser";
 import { CatalogueSkeletonGrid } from "@/components/Skeleton";
 import { JsonLd } from "@/components/JsonLd";
 import { CTABanner } from "@/components/CTABanner";
+import { getProductBrandName } from "@/lib/product-display";
 
 const company = getCompany();
 const siteUrl = getSiteUrl();
@@ -83,7 +84,7 @@ export default function CategoryPage({ params }: { params: { slug: string } }) {
 
       <div className="mb-8 rounded-card border border-surface-border bg-white p-6 shadow-card sm:p-8">
         <span className="inline-block rounded-full bg-surface-bg px-3 py-1 text-xs font-bold text-brand-600">
-          {category.productLines.join(" • ")}
+          {category.productLines.map(getProductBrandName).join(" • ")}
         </span>
         <h1 className="mt-3 font-heading text-2xl font-extrabold text-navy-900 sm:text-3xl">
           {category.name}

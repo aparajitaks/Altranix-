@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { Category } from "@/lib/schemas";
+import { getProductBrandName } from "@/lib/product-display";
 import { ProductImage } from "./ProductImage";
 
 interface CategoryTileProps {
@@ -27,7 +28,7 @@ export function CategoryTile({ category, productCount }: CategoryTileProps) {
       <div className="flex flex-1 flex-col p-5">
         <div className="mb-2 flex items-center justify-between gap-2">
           <span className="rounded-full bg-surface-bg px-2.5 py-0.5 text-xs font-semibold text-brand-600">
-            {category.productLines.join(" • ")}
+            {category.productLines.map(getProductBrandName).join(" • ")}
           </span>
           <span className="text-xs font-medium text-ink-muted">
             {productCount} {productCount === 1 ? "Product" : "Products"}

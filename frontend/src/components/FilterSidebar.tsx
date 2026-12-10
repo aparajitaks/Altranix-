@@ -3,6 +3,7 @@
 import React, { useEffect, useRef } from "react";
 import { Filter, RotateCcw, X } from "lucide-react";
 import type { Category } from "@/lib/schemas";
+import { getProductBrandName } from "@/lib/product-display";
 
 export interface CatalogueFilterState {
   category: string;
@@ -121,7 +122,7 @@ function FilterGroups({
                   : "text-ink hover:bg-surface-bg"
               }`}
             >
-              {line === "ALTRANIX" ? "ALTRANIX®" : `${line}™`}
+              {getProductBrandName(line)}
             </button>
           ))}
         </div>

@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ArrowRight, Plus } from "lucide-react";
 import type { Product } from "@/lib/schemas";
+import { getProductBrandName, getProductTitleWithoutBrand } from "@/lib/product-display";
 import { useEnquiry } from "@/context/EnquiryContext";
 import { ProductImage } from "./ProductImage";
 
@@ -51,9 +52,6 @@ export function ProductCard({
           priority={priorityImage}
           className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
         />
-        <span className="absolute left-3 top-3 rounded-full border border-surface-border bg-white/95 px-2.5 py-1 text-xs font-bold text-navy-900 shadow-sm">
-          {product.productLine}
-        </span>
       </Link>
 
       <div className="flex flex-1 flex-col p-5">
@@ -65,12 +63,18 @@ export function ProductCard({
           </span>
         </div>
 
+        <div className="mb-2">
+          <span className="inline-flex rounded-lg bg-brand-600 px-3 py-1.5 text-sm font-extrabold text-white shadow-sm">
+            {getProductBrandName(product.productLine)}
+          </span>
+        </div>
+
         <HeadingTag className="font-heading text-lg font-bold leading-snug text-navy-900">
           <Link
             href={`/products/${product.slug}`}
             className="line-clamp-2 transition-colors hover:text-brand-600"
           >
-            {product.name}
+            {getProductTitleWithoutBrand(product.name, product.productLine)}
           </Link>
         </HeadingTag>
 

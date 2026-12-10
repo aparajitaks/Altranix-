@@ -17,6 +17,7 @@ import {
   getProducts,
   getSiteUrl,
 } from "@/lib/data";
+import { getProductBrandName, getProductTitleWithoutBrand } from "@/lib/product-display";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { ProfessionalNotice } from "@/components/ProfessionalNotice";
 import { ProductDetailGallery } from "@/components/ProductDetailGallery";
@@ -156,10 +157,13 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
         <div className="lg:col-span-7">
           <div className="rounded-card border border-surface-border bg-white p-6 shadow-card sm:p-8">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-navy-900 px-3 py-1 text-xs font-bold text-white">
-                {product.productLine === "ALTRANIX"
-                  ? "ALTRANIX®"
-                  : `${product.productLine}™`}
+              <span className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-3.5 py-2 text-white shadow-sm">
+                <span className="text-[9px] font-bold uppercase tracking-widest text-blue-100">
+                  Brand
+                </span>
+                <span className="font-heading text-sm font-extrabold">
+                  {getProductBrandName(product.productLine)}
+                </span>
               </span>
               {category && (
                 <Link
@@ -175,8 +179,8 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
               </span>
             </div>
 
-            <h1 className="mt-4 font-heading text-2xl font-extrabold leading-tight text-navy-900 sm:text-3xl">
-              {product.displayTitle}
+            <h1 className="mt-4 font-heading text-2xl font-bold leading-tight text-navy-900 sm:text-3xl">
+              {getProductTitleWithoutBrand(product.displayTitle, product.productLine)}
             </h1>
 
             <p className="mt-3 text-sm leading-relaxed text-ink sm:text-base">
