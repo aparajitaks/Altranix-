@@ -8,9 +8,7 @@
     "image": "/images/products/altracath-cm-marked-sm.webp",
     "imageAlt": "AltraCath centimetre-marked double-lumen haemodialysis catheter with fixation wings, red arterial and blue venous hubs, and guidewire port",
     "iconName": "Activity",
-    "productLines": [
-      "Altracath"
-    ]
+    "productLines": ["Altracath"]
   },
   {
     "id": "cat-central-venous-catheters",
@@ -21,9 +19,7 @@
     "image": "/images/products/altracath-cvc-kit-sm.webp",
     "imageAlt": "AltraCath Central Venous Catheter complete placement kit with nitinol guidewire, dilator, syringe, and scalpel",
     "iconName": "GitBranch",
-    "productLines": [
-      "Altracath"
-    ]
+    "productLines": ["Altracath"]
   },
   {
     "id": "cat-av-fistula-needles",
@@ -34,9 +30,7 @@
     "image": "/images/products/altraflow-av-fistula-needle-sm.webp",
     "imageAlt": "AltraFlow AV Fistula Needles with green rotating and fixed wings and back-eye cut detail",
     "iconName": "Syringe",
-    "productLines": [
-      "AltraFlow"
-    ]
+    "productLines": ["AltraFlow"]
   },
   {
     "id": "cat-blood-tubing",
@@ -47,9 +41,7 @@
     "image": "/images/products/altraflow-blood-tubing-sm.webp",
     "imageAlt": "AltraFlow coiled hemodialysis blood tubing set with colour-coded arterial and venous connectors",
     "iconName": "Droplets",
-    "productLines": [
-      "AltraFlow"
-    ]
+    "productLines": ["AltraFlow"]
   },
   {
     "id": "cat-biopsy-solutions",
@@ -60,9 +52,7 @@
     "image": "/images/products/altracore-biopsy-pack-sm.webp",
     "imageAlt": "AltraCore Disposable Core Biopsy Gun, pre-loaded needle, and protective sheath",
     "iconName": "Crosshair",
-    "productLines": [
-      "AltraCore"
-    ]
+    "productLines": ["AltraCore"]
   },
   {
     "id": "cat-vascular-access-accessories",
@@ -73,8 +63,6 @@
     "image": "/images/products/introducer-needle-sm.webp",
     "imageAlt": "ALTRANIX percutaneous introducer needles in Square, Round, and Y-shape hub configurations",
     "iconName": "Layers",
-    "productLines": [
-      "ALTRANIX"
-    ]
+    "productLines": ["ALTRANIX"]
   }
 ]

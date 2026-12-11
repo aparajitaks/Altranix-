@@ -1,11 +1,8 @@
 import React from "react";
 import Link from "next/link";
-import Image from "next/image";
 import {
   ArrowRight,
-  Award,
   Building2,
-  CheckCircle2,
   Headphones,
   Layers,
   ShieldCheck,
@@ -16,10 +13,9 @@ import {
   getCategories,
   getCategoryProductCounts,
   getCertifications,
-  getCompany,
   getFeaturedProducts,
 } from "@/lib/data";
-import { WaveDivider } from "@/components/WaveDivider";
+import { HeroCarousel } from "@/components/HeroCarousel";
 import { TrustBadges } from "@/components/TrustBadges";
 import { CategoryTile } from "@/components/CategoryTile";
 import { ProductCard } from "@/components/ProductCard";
@@ -67,7 +63,6 @@ const WHY_CHOOSE_ITEMS = [
 ];
 
 export default function HomePage() {
-  const company = getCompany();
   const categories = getCategories();
   const counts = getCategoryProductCounts();
   const featuredProducts = getFeaturedProducts();
@@ -77,138 +72,12 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero section */}
-      <section className="relative overflow-hidden bg-brand-gradient text-white">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-brand-400/20 blur-3xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute bottom-0 left-1/3 h-64 w-64 rounded-full bg-brand-300/15 blur-2xl"
-        />
-
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 pb-16 pt-10 sm:px-6 lg:grid-cols-12 lg:px-8 lg:pb-20 lg:pt-14">
-          <div className="lg:col-span-7">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-sm">
-              <Award className="h-3.5 w-3.5 text-brand-300" aria-hidden="true" />
-              <span>{company.descriptor}</span>
-            </span>
-
-            <h1 className="mt-5 font-heading text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
-              {company.heroHeadline}
-            </h1>
-
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-blue-50 sm:text-lg">
-              {company.heroSubline} Serving hospitals, dialysis centres, nephrologists,
-              and medical distributors across India.
-            </p>
-
-            <div className="mt-7 flex flex-wrap items-center gap-3.5">
-              <Link
-                href="/products"
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-card bg-white px-6 py-3 text-sm font-bold text-navy-900 shadow-card transition-colors hover:bg-surface-bg"
-              >
-                <span>Explore Products</span>
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-              <Link
-                href="/enquiry"
-                className="inline-flex min-h-[48px] items-center gap-2 rounded-card border-2 border-white/60 bg-navy-900/35 px-6 py-3 text-sm font-bold text-white backdrop-blur-sm transition-colors hover:bg-white/20"
-              >
-                <span>Request a Quote</span>
-              </Link>
-            </div>
-
-            <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-blue-100 sm:text-sm">
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" aria-hidden="true" />
-                <span>AltraCath™ Catheters</span>
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" aria-hidden="true" />
-                <span>AltraFlow™ Fistula &amp; Tubing</span>
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-brand-300" aria-hidden="true" />
-                <span>AltraCore™ Biopsy Systems</span>
-              </span>
-            </div>
-          </div>
-
-          <div className="lg:col-span-5">
-            <div className="relative mx-auto max-w-md rounded-2xl border border-white/25 bg-white p-5 text-ink shadow-card-hover">
-              <div className="grid grid-cols-2 gap-3">
-                <Link
-                  href="/products/altracath-short-term-hemodialysis-catheter"
-                  className="group col-span-2 flex items-center gap-4 rounded-xl border border-surface-border bg-surface-bg/50 p-3 transition-colors hover:border-brand-500"
-                >
-                  <Image
-                    src="/images/products/altracath-cm-marked-sm.webp"
-                    alt="Altracath centimetre-marked double-lumen hemodialysis catheter with red arterial and blue venous hubs"
-                    width={180}
-                    height={180}
-                    priority
-                    className="h-24 w-24 shrink-0 rounded-lg bg-white object-contain p-1 sm:h-28 sm:w-28"
-                  />
-                  <div className="min-w-0">
-                    <span className="text-xs font-bold uppercase tracking-wider text-brand-600">
-                      AltraCath™
-                    </span>
-                    <p className="font-heading text-base font-bold text-navy-900 group-hover:text-brand-600">
-                      Short-Term Hemodialysis Catheter
-                    </p>
-                    <p className="mt-1 text-xs text-ink-muted">
-                      Single, Double &amp; Triple Lumen &bull; Complete Insertion Kit
-                    </p>
-                  </div>
-                </Link>
-
-                <Link
-                  href="/products/altraflow-av-fistula-needle"
-                  className="group rounded-xl border border-surface-border bg-surface-bg/50 p-3 text-center transition-colors hover:border-brand-500"
-                >
-                  <Image
-                    src="/images/products/altraflow-av-fistula-needle-sm.webp"
-                    alt="AltraFlow AV Fistula Needle with back-eye cut"
-                    width={160}
-                    height={160}
-                    priority
-                    className="mx-auto h-24 w-24 rounded-lg bg-white object-contain p-1"
-                  />
-                  <p className="mt-2 font-heading text-xs font-bold text-navy-900 group-hover:text-brand-600">
-                    AV Fistula Needle
-                  </p>
-                </Link>
-
-                <Link
-                  href="/products/altraflow-blood-tubing"
-                  className="group rounded-xl border border-surface-border bg-surface-bg/50 p-3 text-center transition-colors hover:border-brand-500"
-                >
-                  <Image
-                    src="/images/products/altraflow-blood-tubing-sm.webp"
-                    alt="AltraFlow Hemodialysis Blood Tubing"
-                    width={160}
-                    height={160}
-                    priority
-                    className="mx-auto h-24 w-24 rounded-lg bg-white object-contain p-1"
-                  />
-                  <p className="mt-2 font-heading text-xs font-bold text-navy-900 group-hover:text-brand-600">
-                    Blood Tubing
-                  </p>
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <WaveDivider fillClassName="fill-surface-bg" />
-      </section>
+      <HeroCarousel />
 
       {/* 4 Trust Badges */}
       <section
         aria-label="Quality and supply highlights"
-        className="-mt-6 relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"
+        className="relative z-10 mx-auto mt-6 max-w-7xl px-4 sm:px-6 lg:px-8"
       >
         <TrustBadges />
       </section>

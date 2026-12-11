@@ -2893,15 +2893,10 @@
       "Colour-coded for size identification",
       "Sterile single-use (EO)"
     ],
-    "indications": [
-      "Arteriovenous (AV) vascular access for hemodialysis"
-    ],
+    "indications": ["Arteriovenous (AV) vascular access for hemodialysis"],
     "clinicalClaims": [],
     "kitContents": [],
-    "packContents": [
-      "Individual sterile pack",
-      "Box quantity: 50 pieces"
-    ],
+    "packContents": ["Individual sterile pack", "Box quantity: 50 pieces"],
     "storageInfo": "",
     "sterilization": "Ethylene Oxide (EO), single use only",
     "packaging": "Individual sterile pack; 50 pieces per box",
@@ -3119,9 +3114,7 @@
       "Compatible with most standard hemodialysis machines",
       "DEHP-free and latex-free options available"
     ],
-    "indications": [
-      "Extracorporeal hemodialysis blood line circuit"
-    ],
+    "indications": ["Extracorporeal hemodialysis blood line circuit"],
     "clinicalClaims": [],
     "kitContents": [],
     "packContents": [],
@@ -4073,9 +4066,7 @@
       "Diameter: 0.035 in",
       "Product specifications and regulatory documentation available on request"
     ],
-    "indications": [
-      "Assists placement of compatible vascular access catheters"
-    ],
+    "indications": ["Assists placement of compatible vascular access catheters"],
     "clinicalClaims": [],
     "kitContents": [],
     "packContents": [],
