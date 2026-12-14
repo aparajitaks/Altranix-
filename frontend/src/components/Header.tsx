@@ -102,10 +102,10 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
               <Image
                 src="/images/brand/altranix-logo.png"
                 alt={`${company.brand} — ${company.tagline}`}
-                width={150}
-                height={85}
+                width={188}
+                height={107}
                 priority
-                className="h-10 w-auto sm:h-11"
+                className="h-12 w-auto sm:h-14 lg:h-16"
               />
             </Link>
           </div>
