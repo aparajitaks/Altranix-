@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     description: company.heroSubline,
     images: [
       {
-        url: "/images/products/altracath-short-term-catheter-lg.webp",
+        url: "/images/products/altracath-short-term-catheter-v2-lg.webp",
         width: 1200,
         height: 1200,
         alt: `${company.brand} dialysis and vascular access portfolio`,
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${company.brand} — ${company.tagline}`,
     description: company.heroSubline,
-    images: ["/images/products/altracath-short-term-catheter-lg.webp"],
+    images: ["/images/products/altracath-short-term-catheter-v2-lg.webp"],
   },
   alternates: {
     canonical: "/",
