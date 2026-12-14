@@ -48,8 +48,10 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
       {/* Top utility bar */}
       <div className="bg-navy-900 text-xs text-blue-100">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 lg:px-8">
-          <p className="font-medium text-white">
-            {company.descriptor} &bull; {company.services.join(" | ")}
+          <p className="font-medium leading-tight text-white">
+            {company.descriptor}
+            <br />
+            {company.services.join(" | ")}
           </p>
           <div className="flex flex-wrap items-center gap-4">
             <a

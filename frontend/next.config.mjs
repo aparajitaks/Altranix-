@@ -7,13 +7,17 @@ const cspDirectives = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: blob:",
   "font-src 'self' data:",
-  "connect-src 'self'",
+  // Dev needs ws:/wss: for the Next.js HMR socket.
+  isDev ? "connect-src 'self' ws: wss:" : "connect-src 'self'",
   "frame-src https://www.google.com https://maps.google.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
-  "frame-ancestors 'self'",
-].join("; ");
+  // Allow the editor/webview preview to embed the app in dev only.
+  isDev ? "" : "frame-ancestors 'self'",
+]
+  .filter(Boolean)
+  .join("; ");
 
 const nextConfig = {
   poweredByHeader: false,
@@ -32,10 +36,10 @@ const nextConfig = {
             key: "Content-Security-Policy",
             value: cspDirectives,
           },
-          {
-            key: "X-Frame-Options",
-            value: "SAMEORIGIN",
-          },
+          // X-Frame-Options breaks the editor/webview preview in dev.
+          ...(isDev
+            ? []
+            : [{ key: "X-Frame-Options", value: "SAMEORIGIN" }]),
           {
             key: "Referrer-Policy",
             value: "strict-origin-when-cross-origin",

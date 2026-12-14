@@ -45,8 +45,10 @@ export function Footer({ company, categories, certifications }: FooterProps) {
             <p className="mt-4 font-heading text-base font-bold text-white">
               {company.tagline}
             </p>
-            <p className="mt-1 text-sm text-blue-200">
-              {company.descriptor} &bull; {company.services.join(" | ")}
+            <p className="mt-1 text-sm leading-relaxed text-blue-200">
+              {company.descriptor}
+              <br />
+              {company.services.join(" | ")}
             </p>
             <p className="mt-4 text-xs leading-relaxed text-blue-200">
               Regulated B2B supply of dialysis, vascular access, and interventional
