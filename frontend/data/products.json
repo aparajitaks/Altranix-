@@ -3172,14 +3172,6 @@
       {
         "sm": "/images/products/altraflow-blood-tubing-v3-2-sm.webp",
         "lg": "/images/products/altraflow-blood-tubing-v3-2-lg.webp",
-        "alt": "AltraFlow blood tubing configuration panel showing pre-pump and post-pump hemodialysis line sets",
-        "width": 400,
-        "height": 300,
-        "isPlaceholder": false
-      },
-      {
-        "sm": "/images/products/altraflow-blood-tubing-v3-3-sm.webp",
-        "lg": "/images/products/altraflow-blood-tubing-v3-3-lg.webp",
         "alt": "ALTRAFLOW hemodialysis blood tubing overview with arterial and venous blood lines, drip chambers, and pressure monitoring lines",
         "width": 400,
         "height": 300,
@@ -3660,7 +3652,7 @@
     "name": "Introducer Needle",
     "displayTitle": "Introducer Needle",
     "productLine": "ALTRANIX",
-    "categorySlug": "vascular-access-accessories",
+    "categorySlug": "introducer-needles",
     "featured": false,
     "shortDescription": "Kink-resistant stainless steel percutaneous introducer needles across 18 Square, Round, Y-shape, Jelco, and Transseptal variants.",
     "overview": "ALTRANIX® Introducer Needles are constructed with a sharp smooth tip and kink-resistant stainless steel cannula, offered across 18 sterile single-use vascular configurations with colour-coded hubs and standard bevel or atraumatic blunt tips.",
@@ -4111,7 +4103,7 @@
     "name": "ALTRANIX® Nitinol Guidewire",
     "displayTitle": "ALTRANIX® Nitinol Guidewire",
     "productLine": "ALTRANIX",
-    "categorySlug": "vascular-access-accessories",
+    "categorySlug": "guidewires",
     "featured": false,
     "shortDescription": "Flexible 0.035 in nitinol core guidewire with J-tip distal configuration for catheter placement.",
     "overview": "A flexible nitinol guidewire designed to assist catheter placement during vascular access procedures. Refer to product label and approved IFU for complete specifications. Product specifications and regulatory documentation available on request.",

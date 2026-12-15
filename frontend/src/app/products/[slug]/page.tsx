@@ -150,11 +150,11 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
 
       {/* Main Product Hero */}
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="lg:col-span-5">
+        <div className="lg:col-span-6">
           <ProductDetailGallery images={product.images} productName={product.name} />
         </div>
 
-        <div className="lg:col-span-7">
+        <div className="lg:col-span-6">
           <div className="rounded-card border border-surface-border bg-white p-6 shadow-card sm:p-8">
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-3.5 py-2 text-white shadow-sm">

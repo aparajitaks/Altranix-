@@ -7,6 +7,7 @@ import { ChevronDown, ClipboardList, Mail, Menu, Phone } from "lucide-react";
 import type { Category, CompanyInfo } from "@/lib/schemas";
 import type { SearchableEntry } from "@/lib/data";
 import { useEnquiry } from "@/context/EnquiryContext";
+import { CATALOGUE_PDF_PATH } from "@/lib/catalogue";
 import { SearchBar } from "./SearchBar";
 import { MegaMenu } from "./MegaMenu";
 import { MobileMenu } from "./MobileMenu";
@@ -96,6 +97,7 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
 
             <Link
               href="/"
+              prefetch={false}
               className="flex shrink-0 items-center gap-2.5 rounded-lg py-1"
               aria-label={`${company.brand} Home`}
             >
@@ -132,20 +134,31 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
                 />
               </button>
             </div>
+            <a
+              href={CATALOGUE_PDF_PATH}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"
+            >
+              Catalogue
+            </a>
             <Link
               href="/quality"
+              prefetch={false}
               className="inline-flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"
             >
               Quality
             </Link>
             <Link
               href="/about"
+              prefetch={false}
               className="inline-flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"
             >
               About
             </Link>
             <Link
               href="/contact"
+              prefetch={false}
               className="inline-flex min-h-[44px] items-center rounded-lg px-3 py-2 text-sm font-semibold text-navy-900 transition-colors hover:bg-surface-bg hover:text-brand-600"
             >
               Contact
@@ -177,6 +190,7 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
 
             <Link
               href="/enquiry"
+              prefetch={false}
               className="hidden min-h-[44px] items-center justify-center rounded-card bg-brand-600 px-4 py-2 text-sm font-bold text-white transition-colors hover:bg-navy-900 sm:inline-flex"
             >
               Request a Quote

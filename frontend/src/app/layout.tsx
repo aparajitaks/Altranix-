@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Saira, Inter } from "next/font/google";
+import { Manrope, Inter } from "next/font/google";
 import "./globals.css";
 import {
   getCategories,
@@ -16,11 +16,12 @@ import { Toast } from "@/components/Toast";
 import { WhatsAppFloatingButton } from "@/components/WhatsAppFloatingButton";
 import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { JsonLd } from "@/components/JsonLd";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
-const saira = Saira({
+const manrope = Manrope({
   subsets: ["latin"],
   weight: ["500", "600", "700", "800"],
-  variable: "--font-saira",
+  variable: "--font-manrope",
   display: "swap",
 });
 
@@ -37,17 +38,19 @@ const siteUrl = getSiteUrl();
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${company.brand} — ${company.tagline}`,
+    default: `${company.brand} | Dialysis, Renal Care & Vascular Access Medical Devices`,
     template: `%s | ${company.brand}`,
   },
-  description: `${company.descriptor}: Dialysis catheters, CVCs, AV fistula needles, blood tubing, biopsy guns, and vascular access devices for hospitals and dialysis centres across India.`,
+  description:
+    "Explore ALTRANIX® medical devices and healthcare consumables, including hemodialysis catheters, AV fistula needles, blood tubing sets, central venous catheters and biopsy solutions.",
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
     siteName: company.brand,
-    title: `${company.brand} — ${company.tagline}`,
-    description: company.heroSubline,
+    title: `${company.brand} | Dialysis, Renal Care & Vascular Access Medical Devices`,
+    description:
+      "Specialised medical devices and healthcare consumables for dialysis, vascular access, critical care and diagnostic procedures.",
     images: [
       {
         url: "/images/products/altracath-short-term-catheter-v3-lg.webp",
@@ -59,8 +62,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${company.brand} — ${company.tagline}`,
-    description: company.heroSubline,
+    title: `${company.brand} | Dialysis, Renal Care & Vascular Access Medical Devices`,
+    description:
+      "Specialised medical devices and healthcare consumables for dialysis, vascular access, critical care and diagnostic procedures.",
     images: ["/images/products/altracath-short-term-catheter-v3-lg.webp"],
   },
   alternates: {
@@ -99,8 +103,17 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className={`${saira.variable} ${inter.variable}`}>
+    <html
+      lang="en"
+      className={`${manrope.variable} ${inter.variable}`}
+      suppressHydrationWarning
+    >
       <body className="flex min-h-screen flex-col bg-surface-bg text-ink antialiased">
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js-reveal');",
+          }}
+        />
         <JsonLd data={organizationLd} />
         <a href="#main-content" className="skip-link">
           Skip to main content
@@ -123,6 +136,7 @@ export default function RootLayout({
           <WhatsAppFloatingButton whatsappNumber={company.whatsappNumber} />
           <Toast />
         </EnquiryProvider>
+        <ScrollReveal />
       </body>
     </html>
   );

@@ -3,22 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --navy-900: #0a1f5c;
-  --navy-700: #1f3a7a;
-  --blue-600: #0a3fa8;
-  --blue-500: #2e6db4;
-  --sky-400: #00a8f0;
-  --cyan-300: #4fdcec;
-  --teal-500: #0095c0;
-  --bg: #f5f9ff;
+  --navy-900: #06234b;
+  --navy-700: #0c3157;
+  --blue-600: #005cb9;
+  --blue-500: #004a96;
+  --sky-400: #00b9df;
+  --cyan-300: #7fe0f2;
+  --teal-500: #0081a8;
+  --bg: #eef7fc;
   --surface: #ffffff;
-  --text: #0f172a;
-  --muted: #5b6b8a;
-  --border: #dce6f5;
+  --text: #0b1b33;
+  --muted: #51648a;
+  --border: #d6e7f5;
   --success: #12a150;
   --warning: #f59e0b;
   --danger: #dc2626;
-  --brand-gradient: linear-gradient(135deg, #0a1f5c 0%, #0a3fa8 50%, #00a8f0 100%);
+  --brand-gradient: linear-gradient(135deg, #06234b 0%, #005cb9 55%, #00b9df 100%);
+  --hero-overlay: linear-gradient(
+    100deg,
+    rgba(6, 35, 75, 0.96) 0%,
+    rgba(6, 35, 75, 0.86) 34%,
+    rgba(6, 35, 75, 0.55) 58%,
+    rgba(6, 35, 75, 0.12) 84%,
+    rgba(6, 35, 75, 0) 100%
+  );
 }
 
 html {
@@ -57,7 +65,8 @@ h2,
 h3,
 h4,
 .font-heading {
-  font-family: var(--font-saira), system-ui, sans-serif;
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  letter-spacing: -0.01em;
 }
 
 /* Visible accessible keyboard focus ring */
@@ -94,11 +103,68 @@ h4,
 }
 
 .table-scroll-container::-webkit-scrollbar-track {
-  background: #edf3fc;
+  background: #e4f1fa;
   border-radius: 9999px;
 }
 
 .table-scroll-container::-webkit-scrollbar-thumb {
-  background: #b8cde8;
+  background: #a9cbe6;
   border-radius: 9999px;
+}
+
+/* Cinematic hero overlay (navy left → transparent right) */
+.hero-overlay {
+  background-image: var(--hero-overlay);
+}
+
+/* Restrained scroll-reveal motion.
+   Targets are only hidden while `.js-reveal` is on <html> (set before paint),
+   so the content stays visible when JavaScript is unavailable. */
+.js-reveal [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 22px, 0);
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 0.61, 0.36, 1),
+    transform 0.75s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.js-reveal [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js-reveal [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Hero entrance */
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-rise {
+  animation: hero-rise 0.9s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+
+.hero-rise-delay-1 {
+  animation-delay: 0.12s;
+}
+
+.hero-rise-delay-2 {
+  animation-delay: 0.24s;
+}
+
+.hero-rise-delay-3 {
+  animation-delay: 0.36s;
 }

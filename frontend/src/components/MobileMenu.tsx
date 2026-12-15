@@ -2,9 +2,10 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { ChevronDown, Phone, X } from "lucide-react";
+import { ChevronDown, Download, Phone, X } from "lucide-react";
 import type { Category, CompanyInfo } from "@/lib/schemas";
 import type { SearchableEntry } from "@/lib/data";
+import { CATALOGUE_PDF_FILENAME, CATALOGUE_PDF_PATH } from "@/lib/catalogue";
 import { SearchBar } from "./SearchBar";
 
 const PRODUCT_BRANDS = [
@@ -116,6 +117,7 @@ export function MobileMenu({
             <li>
               <Link
                 href="/"
+                prefetch={false}
                 onClick={onClose}
                 className="flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
               >
@@ -142,6 +144,7 @@ export function MobileMenu({
                   <li>
                     <Link
                       href="/products"
+                      prefetch={false}
                       onClick={onClose}
                       className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-semibold text-brand-600 hover:bg-surface-bg"
                     >
@@ -155,6 +158,7 @@ export function MobileMenu({
                     <li key={cat.id}>
                       <Link
                         href={`/products/category/${cat.slug}`}
+                        prefetch={false}
                         onClick={onClose}
                         className="flex min-h-[44px] items-center rounded-lg px-3 text-sm text-ink-muted hover:bg-surface-bg hover:text-brand-600"
                       >
@@ -165,6 +169,7 @@ export function MobileMenu({
                   <li>
                     <Link
                       href="/products#product-categories"
+                      prefetch={false}
                       onClick={onClose}
                       className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-semibold text-brand-600 hover:bg-surface-bg"
                     >
@@ -178,6 +183,7 @@ export function MobileMenu({
                     <li key={line}>
                       <Link
                         href={`/products?line=${encodeURIComponent(line)}`}
+                        prefetch={false}
                         onClick={onClose}
                         className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-bold text-navy-900 hover:bg-surface-bg hover:text-brand-600"
                       >
@@ -189,8 +195,20 @@ export function MobileMenu({
               )}
             </li>
             <li>
+              <a
+                href={CATALOGUE_PDF_PATH}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={onClose}
+                className="flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
+              >
+                Catalogue
+              </a>
+            </li>
+            <li>
               <Link
                 href="/quality"
+                prefetch={false}
                 onClick={onClose}
                 className="flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
               >
@@ -200,6 +218,7 @@ export function MobileMenu({
             <li>
               <Link
                 href="/about"
+                prefetch={false}
                 onClick={onClose}
                 className="flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
               >
@@ -209,6 +228,7 @@ export function MobileMenu({
             <li>
               <Link
                 href="/contact"
+                prefetch={false}
                 onClick={onClose}
                 className="flex min-h-[44px] items-center rounded-lg px-3 font-semibold text-navy-900 hover:bg-surface-bg"
               >
@@ -221,6 +241,7 @@ export function MobileMenu({
         <div className="border-t border-surface-border bg-surface-bg p-4">
           <Link
             href="/enquiry"
+            prefetch={false}
             onClick={onClose}
             className="flex min-h-[44px] w-full items-center justify-center rounded-card bg-brand-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-navy-900"
           >
@@ -232,6 +253,14 @@ export function MobileMenu({
           >
             <Phone className="h-4 w-4 text-brand-600" aria-hidden="true" />
             <span>{company.phone}</span>
+          </a>
+          <a
+            href={CATALOGUE_PDF_PATH}
+            download={CATALOGUE_PDF_FILENAME}
+            className="mt-3 flex min-h-[44px] items-center justify-center gap-2 rounded-card border border-surface-border bg-white px-4 py-2 text-sm font-semibold text-brand-600"
+          >
+            <Download className="h-4 w-4" aria-hidden="true" />
+            <span>Download Catalogue</span>
           </a>
         </div>
       </div>

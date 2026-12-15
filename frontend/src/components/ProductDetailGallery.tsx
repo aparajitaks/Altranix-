@@ -18,13 +18,14 @@ export function ProductDetailGallery({
 
   return (
     <div className="space-y-3">
-      <div className="relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-card border border-surface-border bg-white p-6 shadow-card">
+      <div className="relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-card border border-surface-border bg-white p-3 shadow-card sm:p-4">
         <ProductImage
           key={current.lg}
           src={current.lg}
           alt={current.alt || productName}
-          width={current.width}
-          height={current.height}
+          width={1200}
+          height={900}
+          sizes="(min-width: 1024px) 560px, 100vw"
           priority
           className="h-full w-full object-contain"
         />
@@ -41,7 +42,7 @@ export function ProductDetailGallery({
                 onClick={() => setSelectedIndex(idx)}
                 aria-label={`View image ${idx + 1}: ${img.alt}`}
                 aria-pressed={active}
-                className={`relative h-20 w-20 overflow-hidden rounded-card border-2 bg-white p-1.5 transition-all ${
+                className={`relative h-24 w-24 overflow-hidden rounded-card border-2 bg-white p-1.5 transition-all ${
                   active
                     ? "border-brand-600 ring-2 ring-brand-400/30"
                     : "border-surface-border hover:border-brand-500"
@@ -50,8 +51,8 @@ export function ProductDetailGallery({
                 <ProductImage
                   src={img.sm}
                   alt={img.alt}
-                  width={80}
-                  height={80}
+                  width={96}
+                  height={96}
                   className="h-full w-full object-contain"
                 />
               </button>

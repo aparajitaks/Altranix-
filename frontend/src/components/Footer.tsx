@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Mail, MapPin, Phone, Clock } from "lucide-react";
 import type { Category, CertificationItem, CompanyInfo } from "@/lib/schemas";
+import { CATALOGUE_PDF_FILENAME, CATALOGUE_PDF_PATH } from "@/lib/catalogue";
 import { CertBadges } from "./CertBadges";
 
 interface FooterProps {
@@ -74,6 +75,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <li key={cat.id}>
                   <Link
                     href={`/products/category/${cat.slug}`}
+                    prefetch={false}
                     className="inline-flex min-h-[36px] items-center text-blue-100 transition-colors hover:text-brand-300"
                   >
                     {cat.name}
@@ -83,6 +85,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
               <li>
                 <Link
                   href="/all-categories"
+                  prefetch={false}
                   className="inline-flex min-h-[36px] items-center font-semibold text-brand-300 hover:text-white"
                 >
                   All Categories &rarr;
@@ -98,17 +101,29 @@ export function Footer({ company, categories, certifications }: FooterProps) {
             </h2>
             <ul className="mt-4 space-y-2 text-sm">
               <li>
-                <Link
-                  href="/products"
+                <a
+                  href={CATALOGUE_PDF_PATH}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
                 >
                   Catalogue
-                </Link>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={CATALOGUE_PDF_PATH}
+                  download={CATALOGUE_PDF_FILENAME}
+                  className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                >
+                  Download Catalogue
+                </a>
               </li>
               <li>
                 <Link
                   href="/enquiry"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   Request a Quote
                 </Link>
@@ -117,6 +132,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <Link
                   href="/quality"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   Quality &amp; Certifications
                 </Link>
@@ -125,6 +141,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <Link
                   href="/about"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   About Us
                 </Link>
@@ -133,6 +150,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <Link
                   href="/contact"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   Contact
                 </Link>
@@ -141,6 +159,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <Link
                   href="/privacy-policy"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   Privacy Policy
                 </Link>
@@ -149,6 +168,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <Link
                   href="/terms-conditions"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   Terms &amp; Conditions
                 </Link>
@@ -157,6 +177,7 @@ export function Footer({ company, categories, certifications }: FooterProps) {
                 <Link
                   href="/disclaimer"
                   className="inline-flex min-h-[36px] items-center text-blue-100 hover:text-brand-300"
+                  prefetch={false}
                 >
                   Medical Disclaimer
                 </Link>

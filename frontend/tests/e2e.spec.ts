@@ -9,7 +9,8 @@ const ALL_ROUTES = [
   "/products/category/av-fistula-needles",
   "/products/category/blood-tubing",
   "/products/category/biopsy-solutions",
-  "/products/category/vascular-access-accessories",
+  "/products/category/introducer-needles",
+  "/products/category/guidewires",
   "/products/altracath-short-term-hemodialysis-catheter",
   "/products/altracath-long-term-hemodialysis-catheter",
   "/products/altracath-central-venous-catheter",
@@ -67,8 +68,10 @@ test.describe("ALTRANIX B2B Website Verification", () => {
     );
     await expect(page.locator("footer")).toContainText("altranixindia.com");
 
-    await expect(page.getByText("Our Product Lines")).toBeVisible();
-    await expect(page.getByText("Why Choose ALTRANIX")).toBeVisible();
+    await expect(page.getByText("Our Product Range")).toBeVisible();
+    await expect(
+      page.getByRole("heading", { name: "A dependable procurement partner" })
+    ).toBeVisible();
 
     expect(consoleErrors).toEqual([]);
     expect(pageErrors).toEqual([]);
@@ -84,7 +87,7 @@ test.describe("ALTRANIX B2B Website Verification", () => {
     await searchInput.fill("AHDC");
 
     const dropdownOption = page
-      .getByRole("option", { name: /Short-Term Hemodialysis Catheter/i })
+      .getByRole("option", { name: /Hemodialysis Catheter \(Short-Term\)/i })
       .first();
     await expect(dropdownOption).toBeVisible();
     await dropdownOption.click();

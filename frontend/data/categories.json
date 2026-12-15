@@ -55,14 +55,25 @@
     "productLines": ["AltraCore"]
   },
   {
-    "id": "cat-vascular-access-accessories",
-    "slug": "vascular-access-accessories",
-    "name": "Vascular Access Accessories",
-    "shortDescription": "Sterile percutaneous introducer needles and 0.035 in J-tip nitinol guidewires.",
-    "description": "Essential interventional vascular access accessories including stainless steel percutaneous introducer needles in 18 configurations and flexible J-tip nitinol guidewires.",
+    "id": "cat-introducer-needles",
+    "slug": "introducer-needles",
+    "name": "Introducer Needles",
+    "shortDescription": "Sterile percutaneous introducer needles in 18 configurations with precision bevel tips.",
+    "description": "Kink-resistant stainless steel percutaneous introducer needles across Square, Round, Y-shape, Jelco, and Transseptal variants with colour-coded hubs for guidewire and catheter introduction in vascular procedures.",
     "image": "/images/products/introducer-needle-v3-sm.webp",
     "imageAlt": "ALTRANIX percutaneous introducer needles across standard clear, colour-coded pink/magenta, and Y-shape hubs with precision bevel tip detail",
-    "iconName": "Layers",
+    "iconName": "Syringe",
+    "productLines": ["ALTRANIX"]
+  },
+  {
+    "id": "cat-guidewires",
+    "slug": "guidewires",
+    "name": "Guidewires",
+    "shortDescription": "0.035 in J-tip nitinol guidewires for smooth vascular navigation.",
+    "description": "Flexible 0.035 in nitinol core guidewires with J-tip distal configuration, designed to assist catheter placement during vascular access procedures.",
+    "image": "/images/products/altranix-nitinol-guidewire-v3-sm.webp",
+    "imageAlt": "ALTRANIX nitinol J-tip guidewire with flexible distal tip and coiled body detail",
+    "iconName": "Waves",
     "productLines": ["ALTRANIX"]
   }
 ]

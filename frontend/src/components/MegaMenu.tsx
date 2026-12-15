@@ -2,9 +2,10 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, Layers } from "lucide-react";
+import { ArrowRight, Download, Layers } from "lucide-react";
 import type { Category } from "@/lib/schemas";
 import { getProductBrandName } from "@/lib/product-display";
+import { CATALOGUE_PDF_FILENAME, CATALOGUE_PDF_PATH } from "@/lib/catalogue";
 import { ProductImage } from "./ProductImage";
 
 const PRODUCT_BRANDS = [
@@ -36,6 +37,7 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
             </h3>
             <Link
               href="/products#product-categories"
+              prefetch={false}
               onClick={onClose}
               className="inline-flex items-center gap-1 text-xs font-semibold text-brand-600 hover:text-navy-900"
             >
@@ -48,6 +50,7 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
               <Link
                 key={cat.id}
                 href={`/products/category/${cat.slug}`}
+                prefetch={false}
                 onClick={onClose}
                 className="group flex items-center gap-3 rounded-card border border-surface-border bg-surface-bg/40 p-3 transition-colors hover:border-brand-500 hover:bg-surface-bg"
               >
@@ -84,6 +87,7 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
                 <li key={line}>
                   <Link
                     href={`/products?line=${encodeURIComponent(line)}`}
+                    prefetch={false}
                     onClick={onClose}
                     className="flex min-h-[38px] items-center justify-between rounded-lg px-2.5 py-1.5 text-sm font-semibold text-navy-900 transition-colors hover:bg-white hover:text-brand-600"
                   >
@@ -96,6 +100,7 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
           </div>
           <Link
             href="/products"
+            prefetch={false}
             onClick={onClose}
             className="mt-4 inline-flex min-h-[44px] items-center justify-center rounded-card bg-brand-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-navy-900"
           >
@@ -103,11 +108,21 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
           </Link>
           <Link
             href="/enquiry"
+            prefetch={false}
             onClick={onClose}
             className="mt-2 inline-flex min-h-[44px] items-center justify-center rounded-card border border-surface-border bg-white px-4 py-2 text-sm font-semibold text-navy-900 transition-colors hover:border-brand-500"
           >
             Request Institutional Quote
           </Link>
+          <a
+            href={CATALOGUE_PDF_PATH}
+            download={CATALOGUE_PDF_FILENAME}
+            onClick={onClose}
+            className="mt-2 inline-flex min-h-[44px] items-center justify-center gap-2 rounded-card border border-surface-border bg-white px-4 py-2 text-sm font-semibold text-brand-600 transition-colors hover:border-brand-500"
+          >
+            <Download className="h-4 w-4" aria-hidden="true" />
+            <span>Download Catalogue</span>
+          </a>
         </div>
       </div>
     </div>

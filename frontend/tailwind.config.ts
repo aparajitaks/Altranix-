@@ -36,21 +36,21 @@ const config: Config = {
         },
       },
       fontFamily: {
-        heading: ["var(--font-saira)", "sans-serif"],
+        heading: ["var(--font-manrope)", "sans-serif"],
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],
       },
       borderRadius: {
         card: "12px",
       },
       boxShadow: {
-        card: "0 4px 20px -2px rgba(10, 31, 92, 0.06), 0 1px 4px 0 rgba(10, 63, 168, 0.04)",
+        card: "0 4px 20px -2px rgba(6, 35, 75, 0.06), 0 1px 4px 0 rgba(0, 92, 185, 0.04)",
         "card-hover":
-          "0 12px 32px -4px rgba(10, 31, 92, 0.12), 0 2px 8px 0 rgba(0, 168, 240, 0.08)",
-        header: "0 2px 16px rgba(10, 31, 92, 0.07)",
+          "0 12px 32px -4px rgba(6, 35, 75, 0.12), 0 2px 8px 0 rgba(0, 185, 223, 0.08)",
+        header: "0 2px 16px rgba(6, 35, 75, 0.07)",
       },
       backgroundImage: {
         "brand-gradient":
-          "linear-gradient(135deg, #0A1F5C 0%, #0A3FA8 50%, #00A8F0 100%)",
+          "linear-gradient(135deg, #06234B 0%, #005CB9 55%, #00B9DF 100%)",
       },
     },
   },
