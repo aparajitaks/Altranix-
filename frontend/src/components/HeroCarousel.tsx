@@ -83,7 +83,7 @@ const SLIDES: HeroSlide[] = [
     mainImage: "/images/hero/hero-long-term.webp",
     mainImageAlt:
       "Altracath 14.5 Fr long-term tunnelled cuffed double-lumen hemodialysis catheter",
-    detailImage: "/images/products/altracath-cvc-kit-v2-sm.webp",
+    detailImage: "/images/products/altracath-cvc-v3-sm.webp",
     detailImageAlt:
       "Altracath Triple Lumen Central Venous Catheter complete placement kit",
     detailCaption: "Complete Sterile CVC & Catheter Kits",
@@ -110,7 +110,7 @@ const SLIDES: HeroSlide[] = [
     mainImage: "/images/hero/hero-blood-tubing.webp",
     mainImageAlt:
       "AltraFlow hemodialysis blood tubing set with colour-coded arterial and venous connectors",
-    detailImage: "/images/products/altraflow-av-fistula-needle-detail-sm.webp",
+    detailImage: "/images/products/altraflow-av-fistula-needle-v3-sm.webp",
     detailImageAlt: "AltraFlow AV Fistula Needle with Back-Eye Cut detail",
     detailCaption: "AV Needle With Back-Eye Cut",
     pillars: [
@@ -136,7 +136,7 @@ const SLIDES: HeroSlide[] = [
     mainImage: "/images/hero/hero-guidewire.webp",
     mainImageAlt:
       "ALTRANIX guidewire coiled in dispenser hoop with angled and straight distal tip profiles",
-    detailImage: "/images/products/altracore-biopsy-gun-v2-sm.webp",
+    detailImage: "/images/products/altracore-biopsy-gun-v3-sm.webp",
     detailImageAlt: "AltraCore Disposable Core Biopsy Gun with depth-marked needle",
     detailCaption: "AltraCore™ 14G–20G Biopsy Gun",
     pillars: [

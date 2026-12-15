@@ -52,6 +52,12 @@ export function ProductCard({
           priority={priorityImage}
           className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
         />
+        <span className="pointer-events-none absolute left-3 top-3 z-10 text-sm font-extrabold tracking-tight text-navy-800">
+          ALTRANIX&reg;
+        </span>
+        <span className="absolute right-3 top-3 z-10 inline-flex items-center rounded-lg bg-brand-600 px-2.5 py-1 text-xs font-extrabold text-white shadow-sm sm:px-3 sm:py-1.5 sm:text-sm">
+          {getProductBrandName(product.productLine)}
+        </span>
       </Link>
 
       <div className="flex flex-1 flex-col p-5">
@@ -60,12 +66,6 @@ export function ProductCard({
           <span className="shrink-0 rounded bg-surface-bg px-2 py-0.5 font-semibold text-navy-700">
             {product.variants.length}{" "}
             {product.variants.length === 1 ? "Config" : "Variants"}
-          </span>
-        </div>
-
-        <div className="mb-2">
-          <span className="inline-flex rounded-lg bg-brand-600 px-3 py-1.5 text-sm font-extrabold text-white shadow-sm">
-            {getProductBrandName(product.productLine)}
           </span>
         </div>
 

@@ -5,8 +5,8 @@
     "name": "Hemodialysis Catheters",
     "shortDescription": "Short-term and tunnelled cuffed long-term AltraCath™ catheters with complete insertion kits.",
     "description": "Biocompatible polyurethane short-term multi-lumen hemodialysis catheters and tunnelled cuffed double-lumen long-term catheters designed for acute and chronic renal vascular access.",
-    "image": "/images/products/altracath-short-term-catheter-v2-sm.webp",
-    "imageAlt": "AltraCath centimetre-marked double-lumen haemodialysis catheter with fixation wings, red arterial and blue venous hubs, and guidewire port",
+    "image": "/images/products/altracath-hdc-assembly-v3-sm.webp",
+    "imageAlt": "AltraCath hemodialysis catheter assembly product display showing the catheter range with colour-coded hubs, fixation wings, and vascular access components",
     "iconName": "Activity",
     "productLines": ["Altracath"]
   },
@@ -16,7 +16,7 @@
     "name": "Central Venous Catheters",
     "shortDescription": "Polyurethane AltraCath™ CVCs in single, double, and triple lumen configurations.",
     "description": "Soft-tip polyurethane Central Venous Catheters with radiopaque fluoroscopy visibility, nitinol guidewire with advancer, and sterile complete placement kit.",
-    "image": "/images/products/altracath-cvc-kit-v2-sm.webp",
+    "image": "/images/products/altracath-cvc-v3-sm.webp",
     "imageAlt": "Altracath Triple Lumen Central Venous Catheter complete placement kit with guidewire, dilator, Y-introducer needle, syringe, clamps, caps, and scalpel",
     "iconName": "GitBranch",
     "productLines": ["Altracath"]
@@ -27,7 +27,7 @@
     "name": "AV Fistula Needles",
     "shortDescription": "AltraFlow™ arteriovenous fistula needles with back-eye cut and rotating or fixed wings.",
     "description": "Sterile single-use AltraFlow™ AV fistula needles featuring back-eye cut for optimal blood flow, smooth atraumatic tips, and colour-coded gauges (15G, 16G, 17G).",
-    "image": "/images/products/altraflow-av-fistula-needle-sm.webp",
+    "image": "/images/products/altraflow-av-fistula-needle-v3-sm.webp",
     "imageAlt": "AltraFlow AV Fistula Needles with green rotating and fixed wings and back-eye cut detail",
     "iconName": "Syringe",
     "productLines": ["AltraFlow"]
@@ -38,7 +38,7 @@
     "name": "Blood Tubing",
     "shortDescription": "AltraFlow™ hemodialysis blood lines with colour-coded connectors and sampling ports.",
     "description": "Medical-grade transparent PVC hemodialysis blood tubing sets compatible with most standard hemodialysis machines, available in Pre-Pump and Post-Pump configurations.",
-    "image": "/images/products/altraflow-blood-tubing-v2-sm.webp",
+    "image": "/images/products/altraflow-blood-tubing-v3-sm.webp",
     "imageAlt": "AltraFlow coiled hemodialysis blood tubing set with colour-coded arterial and venous connectors and injection ports",
     "iconName": "Droplets",
     "productLines": ["AltraFlow"]
@@ -49,7 +49,7 @@
     "name": "Biopsy Solutions",
     "shortDescription": "AltraCore™ spring-loaded, fully automatic disposable core biopsy guns (14G–20G).",
     "description": "Single-use spring-loaded disposable core biopsy instruments with echogenic needle tip, centimetre markings, and 19 mm sample notch for solid organ biopsies.",
-    "image": "/images/products/altracore-biopsy-gun-v2-sm.webp",
+    "image": "/images/products/altracore-biopsy-gun-v3-sm.webp",
     "imageAlt": "AltraCore Disposable Core Biopsy Gun with spring-loaded actuator, centimetre-marked echogenic needle, and depth marking inset",
     "iconName": "Crosshair",
     "productLines": ["AltraCore"]
@@ -60,7 +60,7 @@
     "name": "Vascular Access Accessories",
     "shortDescription": "Sterile percutaneous introducer needles and 0.035 in J-tip nitinol guidewires.",
     "description": "Essential interventional vascular access accessories including stainless steel percutaneous introducer needles in 18 configurations and flexible J-tip nitinol guidewires.",
-    "image": "/images/products/introducer-needle-v2-sm.webp",
+    "image": "/images/products/introducer-needle-v3-sm.webp",
     "imageAlt": "ALTRANIX percutaneous introducer needles across standard clear, colour-coded pink/magenta, and Y-shape hubs with precision bevel tip detail",
     "iconName": "Layers",
     "productLines": ["ALTRANIX"]

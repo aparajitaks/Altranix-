@@ -2,8 +2,8 @@
   {
     "id": "p1",
     "slug": "altracath-short-term-hemodialysis-catheter",
-    "name": "Altracath™ Short-Term Hemodialysis Catheter",
-    "displayTitle": "Altracath™ Short-Term Hemodialysis Catheter",
+    "name": "Altracath™ Hemodialysis Catheter (Short-Term)",
+    "displayTitle": "Altracath™ Hemodialysis Catheter (Short-Term)",
     "productLine": "Altracath",
     "categorySlug": "hemodialysis-catheters",
     "featured": true,
@@ -58,27 +58,43 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altracath-short-term-catheter-v2-sm.webp",
-        "lg": "/images/products/altracath-short-term-catheter-v2-lg.webp",
-        "alt": "ALTRACATH double-lumen hemodialysis catheter with centimetre depth markings, fixation wings, red arterial hub, blue venous hub, and guidewire port",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-short-term-catheter-v3-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-v3-lg.webp",
+        "alt": "AltraCath short-term double-lumen hemodialysis catheters with centimetre depth markings, fixation wings, and colour-coded blue hubs",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       },
       {
-        "sm": "/images/products/altracath-insertion-kit-v2-sm.webp",
-        "lg": "/images/products/altracath-insertion-kit-v2-lg.webp",
-        "alt": "Complete ALTRACATH hemodialysis catheter insertion kit containing sterile drape, gauze, scalpel, syringe, introducer needles, dilator, catheter, and guidewire",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-short-term-catheter-v3-2-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-v3-2-lg.webp",
+        "alt": "AltraCath short-term catheter insertion kit laid out in a sterile tray with catheter, guidewire, dilators, introducer needles, syringes, and drapes",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       },
       {
-        "sm": "/images/products/altracath-anatomy-diagram-v2-sm.webp",
-        "lg": "/images/products/altracath-anatomy-diagram-v2-lg.webp",
-        "alt": "ALTRACATH haemodialysis catheter range display showing multi-lumen catheters with colour-coded arterial and venous hubs and centimetre depth markings",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-short-term-catheter-v3-3-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-v3-3-lg.webp",
+        "alt": "AltraCath hemodialysis catheter product feature panel showing the soft atraumatic tip, shaft length markings, fixation wings, and multi-lumen options",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-short-term-catheter-v3-4-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-v3-4-lg.webp",
+        "alt": "AltraCath hemodialysis catheter assembly and configuration overview with colour-coded arterial and venous hubs",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-short-term-catheter-v3-5-sm.webp",
+        "lg": "/images/products/altracath-short-term-catheter-v3-5-lg.webp",
+        "alt": "AltraCath haemodialysis catheter assembly product display showing the catheter range and vascular access components",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -2361,8 +2377,8 @@
   {
     "id": "p2",
     "slug": "altracath-long-term-hemodialysis-catheter",
-    "name": "Altracath™ Long-Term Hemodialysis Catheter",
-    "displayTitle": "Altracath™ Long-Term Hemodialysis Catheter (Tunnelled, Cuffed, Double Lumen)",
+    "name": "Altracath™ Hemodialysis Catheter (Long-Term)",
+    "displayTitle": "Altracath™ Hemodialysis Catheter (Long-Term, Tunnelled, Cuffed, Double Lumen)",
     "productLine": "Altracath",
     "categorySlug": "hemodialysis-catheters",
     "featured": true,
@@ -2412,19 +2428,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altracath-long-term-catheter-v2-sm.webp",
-        "lg": "/images/products/altracath-long-term-catheter-v2-lg.webp",
-        "alt": "ALTRACATH long-term tunnelled cuffed double-lumen hemodialysis catheters showing Dacron fixation cuffs, suture wings, and red arterial and blue venous clamps",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-long-term-catheter-v3-sm.webp",
+        "lg": "/images/products/altracath-long-term-catheter-v3-lg.webp",
+        "alt": "AltraCath long-term tunnelled cuffed double-lumen hemodialysis catheter with suture wings and colour-coded arterial and venous clamps",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       },
       {
-        "sm": "/images/products/altracath-long-term-kit-v2-sm.webp",
-        "lg": "/images/products/altracath-long-term-kit-v2-lg.webp",
-        "alt": "ALTRACATH Long-Term Hemodialysis Catheter complete insertion kit with sterile drape and gauze, catheter, scalpel, introducer needle, tunneler, dilators, guidewire in dispenser, and syringes",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-long-term-catheter-v3-2-sm.webp",
+        "lg": "/images/products/altracath-long-term-catheter-v3-2-lg.webp",
+        "alt": "AltraCath long-term hemodialysis catheter insertion kit in a sterile tray with catheter, guidewire, dilators, introducer needles, and syringes",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-long-term-catheter-v3-3-sm.webp",
+        "lg": "/images/products/altracath-long-term-catheter-v3-3-lg.webp",
+        "alt": "AltraCath long-term tunnelled catheter product overview panel with Dacron cuff, clamp, and hub details",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -2618,19 +2642,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altracath-cvc-kit-v2-sm.webp",
-        "lg": "/images/products/altracath-cvc-kit-v2-lg.webp",
-        "alt": "Altracath Triple Lumen Central Venous Catheter (CVC) complete placement kit with guidewire in dispenser, dilator, Y-introducer needle, injection needle, clamps, injection caps, syringe, and scalpel",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-cvc-v3-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-lg.webp",
+        "alt": "AltraCath triple-lumen central venous catheter with colour-coded extensions, centimetre markings, and an atraumatic tip",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       },
       {
-        "sm": "/images/products/altracath-cvc-catheter-v2-sm.webp",
-        "lg": "/images/products/altracath-cvc-catheter-v2-lg.webp",
-        "alt": "Isolated multi-lumen Central Venous Catheter showing colour-coded proximal, medial, distal, and infusion extensions, centimetre markings, and atraumatic tip",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracath-cvc-v3-2-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-2-lg.webp",
+        "alt": "AltraCath Central Venous Catheter CVC range with single, double, and triple lumen options and radiopaque details",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-3-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-3-lg.webp",
+        "alt": "AltraCath triple-lumen central venous catheter product panel with kit contents, guidewire, dilator, and Y-introducer needle",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -2901,19 +2933,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altraflow-av-fistula-needle-sm.webp",
-        "lg": "/images/products/altraflow-av-fistula-needle-lg.webp",
-        "alt": "AltraFlow AV Fistula Needles with green wings, arterial red and venous blue clamps, and back-eye cut detail",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altraflow-av-fistula-needle-v3-sm.webp",
+        "lg": "/images/products/altraflow-av-fistula-needle-v3-lg.webp",
+        "alt": "AltraFlow AV fistula needle set with green wings, back-eye cut tips, and colour-coded arterial and venous extensions",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       },
       {
-        "sm": "/images/products/altraflow-av-fistula-needle-detail-sm.webp",
-        "lg": "/images/products/altraflow-av-fistula-needle-detail-lg.webp",
-        "alt": "Close-up of AltraFlow AV Fistula Needle green wing and back-eye cut tip",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altraflow-av-fistula-needle-v3-2-sm.webp",
+        "lg": "/images/products/altraflow-av-fistula-needle-v3-2-lg.webp",
+        "alt": "AltraFlow AV fistula needles with rotating green wings and back-eye cut tips across multiple gauges",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altraflow-av-fistula-needle-v3-3-sm.webp",
+        "lg": "/images/products/altraflow-av-fistula-needle-v3-3-lg.webp",
+        "alt": "AltraFlow AV Fistula Needle range overview with back-eye cut, gauge options, and colour-coded rotating and fixed wings",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -3122,11 +3162,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altraflow-blood-tubing-v2-sm.webp",
-        "lg": "/images/products/altraflow-blood-tubing-v2-lg.webp",
-        "alt": "AltraFlow coiled hemodialysis blood tubing set with colour-coded arterial and venous connectors, chambers, and injection ports",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altraflow-blood-tubing-v3-sm.webp",
+        "lg": "/images/products/altraflow-blood-tubing-v3-lg.webp",
+        "alt": "AltraFlow hemodialysis blood tubing set with coiled arterial and venous lines, colour-coded connectors, chambers, and injection ports",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altraflow-blood-tubing-v3-2-sm.webp",
+        "lg": "/images/products/altraflow-blood-tubing-v3-2-lg.webp",
+        "alt": "AltraFlow blood tubing configuration panel showing pre-pump and post-pump hemodialysis line sets",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altraflow-blood-tubing-v3-3-sm.webp",
+        "lg": "/images/products/altraflow-blood-tubing-v3-3-lg.webp",
+        "alt": "ALTRAFLOW hemodialysis blood tubing overview with arterial and venous blood lines, drip chambers, and pressure monitoring lines",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -3331,11 +3387,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altracore-biopsy-gun-v2-sm.webp",
-        "lg": "/images/products/altracore-biopsy-gun-v2-lg.webp",
-        "alt": "AltraCore spring-loaded disposable core biopsy gun with centimetre-marked echogenic needle and close-up needle depth marking inset",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altracore-biopsy-gun-v3-sm.webp",
+        "lg": "/images/products/altracore-biopsy-gun-v3-lg.webp",
+        "alt": "AltraCore disposable core biopsy guns with colour-coded depth markers and centimetre-marked echogenic needles",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracore-biopsy-gun-v3-2-sm.webp",
+        "lg": "/images/products/altracore-biopsy-gun-v3-2-lg.webp",
+        "alt": "AltraCore fully automatic biopsy gun range with colour-coded actuators, throw length, and needle gauge options",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracore-biopsy-gun-v3-3-sm.webp",
+        "lg": "/images/products/altracore-biopsy-gun-v3-3-lg.webp",
+        "alt": "AltraCore automatic biopsy instrument product panel showing usage steps and needle specifications",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -3624,19 +3696,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/introducer-needle-v2-sm.webp",
-        "lg": "/images/products/introducer-needle-v2-lg.webp",
-        "alt": "ALTRANIX percutaneous introducer needles in magenta, clear, pink, and lilac Y-shape hubs with bevel tip and Y-hub close-up callouts",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/introducer-needle-v3-sm.webp",
+        "lg": "/images/products/introducer-needle-v3-lg.webp",
+        "alt": "ALTRANIX percutaneous introducer needles with colour-coded hubs and a precision bevel tip close-up",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       },
       {
-        "sm": "/images/products/introducer-needle-banner-v2-sm.webp",
-        "lg": "/images/products/introducer-needle-banner-v2-lg.webp",
-        "alt": "ALTRANIX Introducer Needle showcase featuring dual clear-hub and pink-hub stainless steel bevel needles",
-        "width": 1200,
-        "height": 400,
+        "sm": "/images/products/introducer-needle-v3-2-sm.webp",
+        "lg": "/images/products/introducer-needle-v3-2-lg.webp",
+        "alt": "ALTRANIX introducer needles with clear and coloured hubs and stainless steel bevel tips",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/introducer-needle-v3-3-sm.webp",
+        "lg": "/images/products/introducer-needle-v3-3-lg.webp",
+        "alt": "ALTRANIX introducer needle range panel with straight, angled, and Y-shape hub options and a gauge table",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],
@@ -4062,11 +4142,27 @@
     ],
     "images": [
       {
-        "sm": "/images/products/altranix-nitinol-guidewire-v2-sm.webp",
-        "lg": "/images/products/altranix-nitinol-guidewire-v2-lg.webp",
-        "alt": "ALTRANIX guidewire coiled in transparent dispenser hoop with blue retaining clips, distal tip, and angled and straight atraumatic tip profiles",
-        "width": 1200,
-        "height": 1200,
+        "sm": "/images/products/altranix-nitinol-guidewire-v3-sm.webp",
+        "lg": "/images/products/altranix-nitinol-guidewire-v3-lg.webp",
+        "alt": "ALTRANIX nitinol guidewire coiled in a transparent dispenser with angled and straight atraumatic tip profiles",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altranix-nitinol-guidewire-v3-2-sm.webp",
+        "lg": "/images/products/altranix-nitinol-guidewire-v3-2-lg.webp",
+        "alt": "ALTRANIX nitinol guidewires with J-tip and straight tip profiles and blue retaining clips",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altranix-nitinol-guidewire-v3-3-sm.webp",
+        "lg": "/images/products/altranix-nitinol-guidewire-v3-3-lg.webp",
+        "alt": "ALTRANIX guidewire range panel with tip configurations, diameter, and length options",
+        "width": 400,
+        "height": 300,
         "isPlaceholder": false
       }
     ],

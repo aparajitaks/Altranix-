@@ -24,12 +24,15 @@ export function CategoryTile({ category, productCount }: CategoryTileProps) {
           height={300}
           className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
         />
+        <span className="pointer-events-none absolute left-3 top-3 z-10 text-sm font-extrabold tracking-tight text-navy-800">
+          ALTRANIX&reg;
+        </span>
+        <span className="absolute right-3 top-3 z-10 inline-flex items-center rounded-lg bg-brand-600 px-2.5 py-1 text-xs font-extrabold text-white shadow-sm sm:px-3 sm:py-1.5 sm:text-sm">
+          {category.productLines.map(getProductBrandName).join(" • ")}
+        </span>
       </div>
       <div className="flex flex-1 flex-col p-5">
-        <div className="mb-2 flex items-center justify-between gap-2">
-          <span className="rounded-full bg-surface-bg px-2.5 py-0.5 text-xs font-semibold text-brand-600">
-            {category.productLines.map(getProductBrandName).join(" • ")}
-          </span>
+        <div className="mb-2 flex items-center justify-end gap-2">
           <span className="text-xs font-medium text-ink-muted">
             {productCount} {productCount === 1 ? "Product" : "Products"}
           </span>
