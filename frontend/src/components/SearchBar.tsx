@@ -202,6 +202,7 @@ export function SearchBar({ entries, className = "", onNavigate }: SearchBarProp
                         alt={entry.imageAlt}
                         width={44}
                         height={44}
+                        sizes="44px"
                         className="h-11 w-11 shrink-0 rounded-lg border border-surface-border object-contain p-1"
                       />
                       <div className="min-w-0 flex-1">

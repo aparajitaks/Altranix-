@@ -2644,7 +2644,7 @@
       {
         "sm": "/images/products/altracath-cvc-v3-sm.webp",
         "lg": "/images/products/altracath-cvc-v3-lg.webp",
-        "alt": "AltraCath triple-lumen central venous catheter with colour-coded extensions, centimetre markings, and an atraumatic tip",
+        "alt": "AltraCath triple-lumen central venous catheter with colour-coded extensions, radiopaque line, and atraumatic tip",
         "width": 400,
         "height": 300,
         "isPlaceholder": false
@@ -2652,7 +2652,7 @@
       {
         "sm": "/images/products/altracath-cvc-v3-2-sm.webp",
         "lg": "/images/products/altracath-cvc-v3-2-lg.webp",
-        "alt": "AltraCath Central Venous Catheter CVC range with single, double, and triple lumen options and radiopaque details",
+        "alt": "AltraCath double-lumen central venous catheter with blue fixation wings and atraumatic tip",
         "width": 400,
         "height": 300,
         "isPlaceholder": false
@@ -2660,7 +2660,55 @@
       {
         "sm": "/images/products/altracath-cvc-v3-3-sm.webp",
         "lg": "/images/products/altracath-cvc-v3-3-lg.webp",
-        "alt": "AltraCath triple-lumen central venous catheter product panel with kit contents, guidewire, dilator, and Y-introducer needle",
+        "alt": "AltraCath multi-lumen central venous catheter with labelled proximal, medial, distal, and infusion extensions",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-4-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-4-lg.webp",
+        "alt": "AltraCath single-lumen central venous catheter with centimetre markings and clamp",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-5-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-5-lg.webp",
+        "alt": "AltraCath triple-lumen CVC kit contents panel listing the individual placement kit items",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-6-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-6-lg.webp",
+        "alt": "AltraCath CVC complete range showing single, double, triple, and four lumen catheters",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-7-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-7-lg.webp",
+        "alt": "AltraCath CVC product range and kit overview with specifications, clinical applications, and certifications",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-8-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-8-lg.webp",
+        "alt": "AltraCath CVC packaging artwork with product benefits, kit contents, and specifications",
+        "width": 400,
+        "height": 300,
+        "isPlaceholder": false
+      },
+      {
+        "sm": "/images/products/altracath-cvc-v3-9-sm.webp",
+        "lg": "/images/products/altracath-cvc-v3-9-lg.webp",
+        "alt": "AltraCath triple-lumen CVC specification sheet with key features, clinical applications, and cross-section view",
         "width": 400,
         "height": 300,
         "isPlaceholder": false

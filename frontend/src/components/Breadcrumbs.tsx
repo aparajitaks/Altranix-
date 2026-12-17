@@ -14,6 +14,7 @@ export function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
         <li className="inline-flex items-center">
           <Link
             href="/"
+            prefetch={false}
             className="inline-flex min-h-[36px] items-center gap-1 rounded-md px-1.5 py-1 transition-colors hover:text-brand-600"
           >
             <Home className="h-3.5 w-3.5" aria-hidden="true" />
@@ -31,6 +32,7 @@ export function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
               {item.href && !isLast ? (
                 <Link
                   href={item.href}
+                  prefetch={false}
                   className="inline-flex min-h-[36px] items-center rounded-md px-1.5 py-1 transition-colors hover:text-brand-600"
                 >
                   {item.label}

@@ -144,6 +144,7 @@ export default function QualityPage() {
                   alt={cert.imageAlt}
                   width={390}
                   height={510}
+                  sizes="288px"
                   className="h-72 w-auto rounded-lg object-contain shadow-sm"
                 />
               </div>

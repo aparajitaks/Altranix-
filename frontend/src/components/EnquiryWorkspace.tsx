@@ -70,6 +70,7 @@ export function EnquiryWorkspace({ whatsappNumber }: { whatsappNumber: string })
                       </span>
                       <Link
                         href={`/products/${item.productSlug}`}
+                        prefetch={false}
                         className="block font-heading text-sm font-bold text-navy-900 hover:text-brand-600"
                       >
                         {getProductTitleWithoutBrand(item.productName, item.productLine)}

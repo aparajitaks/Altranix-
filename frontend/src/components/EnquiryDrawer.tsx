@@ -129,6 +129,7 @@ export function EnquiryDrawer() {
                       </span>
                       <Link
                         href={`/products/${item.productSlug}`}
+                        prefetch={false}
                         onClick={() => setDrawerOpen(false)}
                         className="block truncate font-heading text-sm font-bold text-navy-900 hover:text-brand-600"
                       >

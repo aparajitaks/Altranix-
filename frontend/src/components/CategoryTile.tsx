@@ -14,6 +14,7 @@ export function CategoryTile({ category, productCount }: CategoryTileProps) {
   return (
     <Link
       href={`/products/category/${category.slug}`}
+      prefetch={false}
       className="group flex flex-col overflow-hidden rounded-card border border-surface-border bg-white shadow-card transition-all hover:-translate-y-0.5 hover:border-brand-500 hover:shadow-card-hover"
     >
       <div className="relative flex aspect-[4/3] w-full items-center justify-center overflow-hidden bg-surface-bg/60 p-4">
@@ -22,6 +23,7 @@ export function CategoryTile({ category, productCount }: CategoryTileProps) {
           alt={category.imageAlt}
           width={400}
           height={300}
+          sizes="(min-width: 1280px) 400px, (min-width: 640px) 45vw, 92vw"
           className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
         />
         <span className="pointer-events-none absolute left-3 top-3 z-10 text-sm font-extrabold tracking-tight text-navy-800">

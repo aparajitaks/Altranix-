@@ -255,6 +255,7 @@ function CategoryMosaicTile({
           alt={category.imageAlt}
           width={560}
           height={420}
+          sizes="(min-width: 1024px) 420px, (min-width: 768px) 45vw, 92vw"
           className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.04]"
         />
         <span className="pointer-events-none absolute left-3 top-3 z-10 text-sm font-extrabold tracking-tight text-navy-800">
@@ -360,6 +361,7 @@ export default function HomePage() {
                 alt="Dialysis treatment area with hemodialysis machines and clinical seating"
                 width={1600}
                 height={1280}
+                sizes="(min-width: 1024px) 600px, 92vw"
                 className="h-full w-full object-cover"
               />
               <div
@@ -556,6 +558,7 @@ export default function HomePage() {
                       alt={brand.imageAlt}
                       width={1080}
                       height={810}
+                      sizes="(min-width: 1024px) 560px, 92vw"
                       className="h-full w-full object-contain drop-shadow-[0_14px_26px_rgba(10,31,92,0.14)]"
                     />
                   </div>
@@ -972,7 +975,7 @@ export default function HomePage() {
               </div>
               <ul className="mt-6 space-y-2.5 text-sm text-blue-50">
                 {[
-                  "6 product categories",
+                  `${categories.length} product categories`,
                   "Specifications & variant matrices",
                   "Kit contents & packaging details",
                 ].map((line) => (

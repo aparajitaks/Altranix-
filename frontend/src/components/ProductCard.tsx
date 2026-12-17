@@ -42,6 +42,7 @@ export function ProductCard({
     <article className="group flex flex-col overflow-hidden rounded-card border border-surface-border bg-white shadow-card transition-all hover:-translate-y-0.5 hover:border-brand-500 hover:shadow-card-hover">
       <Link
         href={`/products/${product.slug}`}
+        prefetch={false}
         className="relative flex aspect-square w-full items-center justify-center overflow-hidden border-b border-surface-border/70 bg-white p-4"
       >
         <ProductImage
@@ -49,6 +50,7 @@ export function ProductCard({
           alt={primaryImage?.alt ?? product.name}
           width={480}
           height={480}
+          sizes="(min-width: 1280px) 320px, (min-width: 640px) 45vw, 92vw"
           priority={priorityImage}
           className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
         />
@@ -72,6 +74,7 @@ export function ProductCard({
         <HeadingTag className="font-heading text-lg font-bold leading-snug text-navy-900">
           <Link
             href={`/products/${product.slug}`}
+            prefetch={false}
             className="line-clamp-2 transition-colors hover:text-brand-600"
           >
             {getProductTitleWithoutBrand(product.name, product.productLine)}
@@ -85,6 +88,7 @@ export function ProductCard({
         <div className="mt-5 flex flex-wrap items-center gap-2">
           <Link
             href={`/products/${product.slug}`}
+            prefetch={false}
             className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-card border border-brand-600 bg-white px-3 py-2 text-sm font-semibold text-brand-600 transition-colors hover:bg-surface-bg"
           >
             <span>Specs &amp; Sizes</span>
@@ -102,6 +106,7 @@ export function ProductCard({
           ) : (
             <Link
               href={`/products/${product.slug}#variants-table`}
+              prefetch={false}
               className="inline-flex min-h-[44px] items-center justify-center gap-1 rounded-card bg-brand-600 px-3.5 py-2 text-sm font-semibold text-white transition-colors hover:bg-navy-900"
             >
               <Plus className="h-4 w-4" aria-hidden="true" />

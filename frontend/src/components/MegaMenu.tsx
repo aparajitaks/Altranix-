@@ -59,6 +59,7 @@ export function MegaMenu({ categories, isOpen, onClose }: MegaMenuProps) {
                   alt={cat.imageAlt}
                   width={52}
                   height={52}
+                  sizes="48px"
                   className="h-12 w-12 shrink-0 rounded-lg border border-surface-border bg-white object-contain p-1"
                 />
                 <div className="min-w-0">

@@ -74,6 +74,7 @@ export default function AllCategoriesPage() {
                     alt={cat.imageAlt}
                     width={140}
                     height={140}
+                    sizes="144px"
                     className="h-full w-full object-contain"
                   />
                 </Link>
@@ -113,6 +114,7 @@ export default function AllCategoriesPage() {
                     <li key={prod.id}>
                       <Link
                         href={`/products/${prod.slug}`}
+                        prefetch={false}
                         className="inline-flex min-h-[36px] items-center gap-1.5 text-sm font-semibold text-navy-900 hover:text-brand-600"
                       >
                         <span>{prod.name}</span>

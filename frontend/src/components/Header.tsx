@@ -83,14 +83,14 @@ export function Header({ company, categories, searchEntries }: HeaderProps) {
         className="sticky top-0 z-40 border-b border-surface-border bg-white/95 shadow-header backdrop-blur-md"
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-4">
             <button
               ref={mobileBtnRef}
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
               aria-expanded={mobileOpen}
-              className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-navy-900 hover:bg-surface-bg lg:hidden"
+              className="-ml-2 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-navy-900 hover:bg-surface-bg lg:hidden"
             >
               <Menu className="h-6 w-6" aria-hidden="true" />
             </button>
